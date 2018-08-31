@@ -109,17 +109,22 @@ function serviceManager()
             }
             return admin;
         };
-        this.getProgramFolder = function getProgramFolder() {
-            if (require('os').arch() == 'x64') { // 64 bit Windows
-                if (this.GM.PointerSize == 4) { return process.env['ProgramFiles(x86)']; } // 32 Bit App
-                return process.env['ProgramFiles']; // 64 bit App
-            }
-            return process.env['ProgramFiles']; // 32 bit Windows
-        };
-        this.getServiceFolder = function getServiceFolder()
+        this.getProgramFolder = function getProgramFolder()
         {
-            return this.getProgramFolder() + '\\mesh';
+            if (require('os').arch() == 'x64')
+            {
+                // 64 bit Windows
+                if (this.GM.PointerSize == 4)
+                {
+                    return process.env['ProgramFiles(x86)'];    // 32 Bit App
+                } 
+                return process.env['ProgramFiles'];             // 64 bit App
+            }
+
+            // 32 bit Windows
+            return process.env['ProgramFiles'];                 
         };
+        this.getServiceFolder = function getServiceFolder() { return this.getProgramFolder() + '\\mesh'; };
 
         this.enumerateService = function () {
             var machineName = this.GM.CreatePointer();
