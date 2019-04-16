@@ -124,6 +124,27 @@ body {
     font-weight: bold;
 }
 
+#page_content {
+    /*max-height: calc(100vh - 108px);*/
+}
+    .fullscreen #page_content {
+        position: absolute;
+        top: 66px;
+        left: 90px;
+        right: 0px;
+        bottom: 0px;
+    }
+    .arg_hide #page_content {
+        left: 0px;
+    }
+    .fulldesk #page_content {
+        position: static;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+    }
+
 #page_leftbar {
     height: calc(100vh - 66px);
     width: 90px;
