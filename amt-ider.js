@@ -18,8 +18,8 @@ module.exports.CreateAmtIderSession = function (parent, db, ws, req, args, domai
     const fs = require('fs');
     const path = require('path');
     const common = parent.common;
-    const amtMeshRedirModule = require('./amt-redir-mesh.js');
-    const amtMeshIderModule = require('./amt-ider-module.js');
+    const amtMeshRedirModule = require('./amt/amt-redir-mesh.js');
+    const amtMeshIderModule = require('./amt/amt-ider-module.js');
 
     console.log('New Server IDER session from ' + user.name);
 
