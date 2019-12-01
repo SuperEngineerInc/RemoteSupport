@@ -20,7 +20,7 @@
             <div style="float:left; height: 66px; color:#c8c8c8; padding-left:5px; padding-top:14px">
                 <strong><font style="font-size:14px; font-family: Arial, Helvetica, sans-serif;">{{{title2}}}</font></strong>
             </div>
-            <p id="logoutControl" style="color:white;font-size:11px;margin: 10px 10px 0;">{{{logoutControl}}}</p>
+            <p id="logoutControl" style="color:white;font-size:11px;margin: 10px 10px 0;"></p>
         </div>
         <div id="page_leftbar">
             <div style="height:16px"></div>
@@ -104,7 +104,7 @@
                 <span>Copyright 2013 jQuery Foundation and other contributors <a href="http://jquery.com/">http://jquery.com/</a></span>
             </p>
             <p class="MsoNormal">
-                <span>THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</span>
+                <span>THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</span>
             </p>
             <p class="MsoNormal">
                 <b><span>4.jQuery User Interface - MIT License</span></b><span style="font-size:10.0pt;font-family:&quot;Courier New&quot;;mso-fareast-font-family:&quot;Times New Roman&quot;"><o:p></o:p></span>
@@ -137,7 +137,7 @@
                 <span>Copyright (c) 2010 Wojciech &#39;RRH&#39; Ryrych<o:p></o:p></span>
             </p>
             <p class="MsoNormal">
-                <span>THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.<o:p></o:p></span>
+                <span>THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.<o:p></o:p></span>
             </p>
             <p class="MsoNormal">
                 <b><span>7.Webtoolkit Javascript Base 64 – Creative Commons Attribution 2.0 UK License</span></b><span><o:p></o:p></span>
@@ -162,11 +162,18 @@
         var webPageStackMenu = false;
         var webPageFullScreen = true;
         var nightMode = (getstore('_nightMode', '0') == '1');
+        var logoutControls = {{{logoutControls}}};
 
-        var terms = "{{{terms}}}";
-        if (terms != "") { QH('column_l', decodeURIComponent(terms)); }
+        var terms = '{{{terms}}}';
+        if (terms != '') { QH('column_l', decodeURIComponent(terms)); }
         QV('column_l', true);
         userInterfaceSelectMenu();
+
+        // Setup logout control
+        var logoutControl = '';
+        if (logoutControls.name != null) { logoutControl = format("Welcome {0}.", logoutControls.name); }
+        if (logoutControls.logoutUrl != null) { logoutControl += format(' <a href=\"' + logoutControls.logoutUrl + '\" style="color:white">' + "Logout" + '</a>'); }
+        QH('logoutControl', logoutControl);
 
         // Toggle user interface menu
         function showUserInterfaceSelectMenu() {
@@ -200,15 +207,15 @@
             var hide = 0;
             //if (args.hide) { hide = parseInt(args.hide); }
             if (webPageFullScreen == false) {
-                QC('body').remove("menu_stack");
-                QC('body').remove("fullscreen");
-                QC('body').remove("arg_hide");
+                QC('body').remove('menu_stack');
+                QC('body').remove('fullscreen');
+                QC('body').remove('arg_hide');
                 //if (xxcurrentView >= 10) QC('column_l').add('room4submenu');
                 //QV('UserDummyMenuSpan', false);
                 //QV('page_leftbar', false);
             } else {
-                QC('body').add("fullscreen");
-                if (hide & 16) QC('body').add("arg_hide"); // This is replacement for QV('page_leftbar', !(hide & 16));
+                QC('body').add('fullscreen');
+                if (hide & 16) QC('body').add('arg_hide'); // This is replacement for QV('page_leftbar', !(hide & 16));
                 //QV('UserDummyMenuSpan', (xxcurrentView < 10) && webPageFullScreen);
                 //QV('page_leftbar', true);
             }
@@ -223,9 +230,9 @@
                     putstore('webPageStackMenu', webPageStackMenu);
                 }
                 if (webPageStackMenu == false) {
-                    QC('body').remove("menu_stack");
+                    QC('body').remove('menu_stack');
                 } else {
-                    QC('body').add("menu_stack");
+                    QC('body').add('menu_stack');
                     //if (xxcurrentView >= 10) QC('column_l').remove('room4submenu');
                 }
             }
@@ -233,6 +240,7 @@
 
         function putstore(name, val) { try { if (typeof (localStorage) === 'undefined') return; localStorage.setItem(name, val); } catch (e) { } }
         function getstore(name, val) { try { if (typeof (localStorage) === 'undefined') return val; var v = localStorage.getItem(name); if ((v == null) || (v == null)) return val; return v; } catch (e) { return val; } }
+        function format(format) { var args = Array.prototype.slice.call(arguments, 1); return format.replace(/{(\d+)}/g, function (match, number) { return typeof args[number] != 'undefined' ? args[number] : match; }); };
 
     </script>
 </body>
