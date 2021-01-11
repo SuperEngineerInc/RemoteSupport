@@ -40,8 +40,10 @@ module.exports.CreateDB = function (parent, func) {
     obj.pluginsActive = ((parent.config) && (parent.config.settings) && (parent.config.settings.plugins != null) && (parent.config.settings.plugins != false) && ((typeof parent.config.settings.plugins != 'object') || (parent.config.settings.plugins.enabled != false)));
 
     // MongoDB bulk write state
+    /*
     obj.filePendingGet = null;
     obj.filePendingGets = null;
+    */
     obj.filePendingSet = false;
     obj.filePendingSets = null;
     obj.filePendingCb = null;
@@ -1058,7 +1060,30 @@ module.exports.CreateDB = function (parent, func) {
                     if (func != null) { if (obj.filePendingCb == null) { obj.filePendingCb = [ func ]; } else { obj.filePendingCb.push(func); } }
                 }
             };
+            obj.Get = function (id, func) {
+                if (arguments.length > 2) {
+                    var parms = [func];
+                    for (var parmx = 2; parmx < arguments.length; ++parmx) { parms.push(arguments[parmx]); }
+                    var func2 = function _func2(arg1, arg2) {
+                        var userCallback = _func2.userArgs.shift();
+                        _func2.userArgs.unshift(arg2);
+                        _func2.userArgs.unshift(arg1);
+                        userCallback.apply(obj, _func2.userArgs);
+                    };
+                    func2.userArgs = parms;
+                    obj.file.find({ _id: id }).toArray(function (err, docs) {
+                        if ((docs != null) && (docs.length > 0) && (docs[0].links != null)) { docs[0] = common.unEscapeLinksFieldName(docs[0]); }
+                        func2(err, performTypedRecordDecrypt(docs));
+                    });
+                } else {
+                    obj.file.find({ _id: id }).toArray(function (err, docs) {
+                        if ((docs != null) && (docs.length > 0) && (docs[0].links != null)) { docs[0] = common.unEscapeLinksFieldName(docs[0]); }
+                        func(err, performTypedRecordDecrypt(docs));
+                    });
+                }
+            };
 
+            /*
             obj.Get = function (id, func) { // Fast Get operation using a bulk find() to reduce round trips to the database.
                 // Encode arguments into return function if any are present.
                 var func2 = func;
@@ -1085,6 +1110,7 @@ module.exports.CreateDB = function (parent, func) {
                     if (obj.filePendingGet[id] == null) { obj.filePendingGet[id] = [func2]; } else { obj.filePendingGet[id].push(func2); }
                 }
             };
+            */
 
             obj.GetAll = function (func) { obj.file.find({}).toArray(function (err, docs) { func(err, performTypedRecordDecrypt(docs)); }); };
             obj.GetHash = function (id, func) { obj.file.find({ _id: id }).project({ _id: 0, hash: 1 }).toArray(function (err, docs) { func(err, performTypedRecordDecrypt(docs)); }); };
@@ -1467,6 +1493,7 @@ module.exports.CreateDB = function (parent, func) {
         }
     }
 
+    /*
     // MongoDB pending bulk read operation, perform fast bulk document reads.
     function fileBulkReadCompleted(err, docs) {
         // Send out callbacks with results
@@ -1490,6 +1517,7 @@ module.exports.CreateDB = function (parent, func) {
             obj.file.find({ _id: { $in: findlist } }).toArray(fileBulkReadCompleted);
         }
     }
+    */
 
     // MongoDB pending bulk write operation, perform fast bulk document replacement.
     function fileBulkWriteCompleted() {
