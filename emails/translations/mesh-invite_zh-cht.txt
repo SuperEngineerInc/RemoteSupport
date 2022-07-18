@@ -1,4 +1,4 @@
-[[[SERVERNAME]]]-邀請
+[[[SERVERNAME]]] - 邀請
 ~<area-name>
 你好[[[NAME]]]，
 ~</area-name>

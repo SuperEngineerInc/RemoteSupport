@@ -2,7 +2,7 @@
 ~<area-name>
 Hej [[[NAME]]]
 ~</area-name>
-Användaren [[[USERNAME]]] på servern [[[SERVERNAME]]] ([[[SERVERURL]] / [[[URLARGS1]]) ber dig installera programvara för att starta fjärrkontrollsessionen.
+Användaren [[[USERNAME]]] på servern [[[SERVERNAME]]] ([[[SERVERURL]]/[[[URLARGS1]]) ber dig installera programvara för att starta fjärrkontrollsessionen.
 ~<area-msg>
 ~
 Meddelande: [[[[MSG]]]
