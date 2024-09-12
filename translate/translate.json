@@ -575,6 +575,7 @@
     {
       "ca": "#0068bd",
       "en": "#0068bd"
+      "nl": "#0068bd"
     },
     {
       "bs": "&Zatvori",
@@ -2215,9 +2216,6 @@
       "xloc": [
         "player.handlebars->p11->deskarea0->deskarea4->1->timespan"
       ]
-    },
-    {
-      "en": "1"
     },
     {
       "bs": "1 aktivna sesija",
@@ -4357,9 +4355,6 @@
       ]
     },
     {
-      "en": "4"
-    },
-    {
       "bs": "4 dana",
       "ca": "4 dies",
       "cs": "4 dny",
@@ -4743,9 +4738,6 @@
         "default.handlebars->container->dialog->dialogBody->dialog7->d7meshkvm->5->d7bitmapscaling->9",
         "sharing.handlebars->dialog->dialogBody->dialog7->d7meshkvm->5->d7bitmapscaling->9"
       ]
-    },
-    {
-      "en": "6"
     },
     {
       "bs": "6. Rcarousel - MIT licenca",
@@ -5927,6 +5919,7 @@
     },
     {
       "en": "ARM 64bit version of macOS Mesh Agent",
+      "nl": "ARM 64bit versie van de macOS Mesh Agent",
       "xloc": [
         "default.handlebars->47->633"
       ]
@@ -9292,6 +9285,7 @@
     {
       "ca": "Registres d'agents",
       "en": "Agent Logs",
+      "nl": "Agent Logboeken",
       "uk": "Журнал Агента",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents->3",
@@ -10372,6 +10366,7 @@
     {
       "ca": "Tots els registres",
       "en": "All Logs",
+      "nl": "Alle Logboeken",
       "uk": "Усі Журнали",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents->1",
@@ -11087,6 +11082,7 @@
     {
       "ca": "Versió d'Android",
       "en": "Android Version",
+      "nl": "Android Versie",
       "uk": "Версія Android",
       "xloc": [
         "default-mobile.handlebars->11->791",
@@ -11303,6 +11299,7 @@
     {
       "ca": "Apple macOS (desinstal·lació)",
       "en": "Apple macOS (UnInstall)",
+      "nl": "Apple macOS (verwijderen)",
       "uk": "Apple macOS (Деінсталяція)",
       "xloc": [
         "default.handlebars->47->595"
@@ -11375,18 +11372,21 @@
     },
     {
       "en": "Apple™ MacOS ARM 64bit",
+      "nl": "Apple™ MacOS ARM 64bit",
       "xloc": [
         "agentinvite.handlebars->container->column_l->5->macostabarm64->1"
       ]
     },
     {
       "en": "Apple™ MacOS Universal",
+      "nl": "Apple™ MacOS Universeel",
       "xloc": [
         "agentinvite.handlebars->container->column_l->5->macostab->1"
       ]
     },
     {
       "en": "Apple™ MacOS x86-64bit",
+      "nl": "Apple™ MacOS x86-64bit",
       "xloc": [
         "agentinvite.handlebars->container->column_l->5->macostab64->1"
       ]
@@ -12236,6 +12236,7 @@
     {
       "ca": "Esteu segur que voleu obrir aquest fitxer/carpeta a l'escriptori dels dispositius remots?",
       "en": "Are you sure you want to open this file/folder on the remote devices desktop ?",
+      "nl": "Weet u zeker dat u dit bestand/ deze map op het bureaublad van het externe apparaat wilt openen?",
       "uk": "Ви впевнені, що бажаєте відкрити цей файл/теку на стільниці віддаленого пристрою?",
       "xloc": [
         "default.handlebars->47->1542"
@@ -13898,6 +13899,7 @@
     {
       "ca": "Registres de càrrega per lots",
       "en": "Batch Upload Logs",
+      "nl": "Batch Upload Logboeken",
       "uk": "Журнал Пакетного Вивантаження",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents->11",
@@ -15074,6 +15076,7 @@
     {
       "ca": "El format de fitxer CSV és el següent:",
       "en": "CSV file format is as follows:",
+      "nl": "Het CSV bestandsformaat is als volgt:",
       "uk": "Формат файлу CSV нижче:",
       "xloc": [
         "default.handlebars->47->2759"
@@ -15634,6 +15637,7 @@
     {
       "ca": "Canvia els registres de nodes",
       "en": "Change Node Logs",
+      "nl": "Wijzig Node Logboeken",
       "uk": "Журнал Зміни Вузлів",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents->13",
@@ -21368,6 +21372,7 @@
     {
       "ca": "Creeu molts comptes alhora important un fitxer JSON o CSV",
       "en": "Create many accounts at once by importing a JSON or CSV file",
+      "nl": "Maak meerdere accounts tegelijk aan door een JSON of een CSV bestand te importeren",
       "uk": "Створіть кілька акаунтів одночасно, імпортувавши файл JSON або CSV",
       "xloc": [
         "default.handlebars->47->2757"
@@ -24649,6 +24654,7 @@
     {
       "ca": "Dispositiu encès",
       "en": "Device Powered On",
+      "nl": "Apparaat is ingeschakeld",
       "uk": "Пристрій Увімкнено",
       "xloc": [
         "default.handlebars->47->2670"
@@ -40418,6 +40424,7 @@
     },
     {
       "en": "Intel&reg; AMT Power on to PXE",
+      "nl": "Intel&reg; AMT inschakelen op PXE",
       "xloc": [
         "default.handlebars->47->1262"
       ]
@@ -40500,6 +40507,7 @@
     },
     {
       "en": "Intel&reg; AMT Reset to PXE",
+      "nl": "Intel&reg; AMT resetten naar PXE",
       "xloc": [
         "default.handlebars->47->1263"
       ]
@@ -41714,6 +41722,7 @@
     {
       "ca": "Format de fitxer CSV no vàlid.",
       "en": "Invalid CSV file format.",
+      "nl": "Ongeldig CSV bestandsformaat.",
       "uk": "Хибний формат файлу CSV.",
       "xloc": [
         "default.handlebars->47->2763",
@@ -43098,6 +43107,7 @@
     {
       "ca": "JPEG",
       "en": "JPEG",
+      "nl": "JPEG",
       "xloc": [
         "default-mobile.handlebars->dialog->3->dialog7->d7meshkvm->3->1->6->3->d7encoding->1",
         "default.handlebars->container->dialog->dialogBody->dialog7->d7meshkvm->9->d7encoding->1"
@@ -43166,6 +43176,7 @@
     {
       "ca": "El format de fitxer JSON és el següent:",
       "en": "JSON file format is as follows:",
+      "nl": "Het JSON bestandsformaat is als volgt:",
       "uk": "Формат файлу JSON наведено далі:",
       "xloc": [
         "default.handlebars->47->2758"
@@ -49225,6 +49236,7 @@
     {
       "ca": "Registres manuals",
       "en": "Manual Logs",
+      "nl": "Handmatige logboeken",
       "uk": "Журнал Власноручний",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents->7",
@@ -51343,6 +51355,7 @@
     {
       "ca": "Microsoft™ Windows ARM de 64 bits",
       "en": "Microsoft™ Windows ARM 64bit",
+      "nl": "Microsoft™ Windows ARM 64bit",
       "uk": "Microsoft™ Windows ARM 64біт",
       "xloc": [
         "agentinvite.handlebars->container->column_l->5->wintabarm64->1"
@@ -57011,6 +57024,7 @@
     {
       "ca": "Obert",
       "en": "Open",
+      "nl": "Open",
       "uk": "Відкрити",
       "xloc": [
         "default.handlebars->container->column_l->p13->p13toolbar->1->2->1->3"
@@ -57049,6 +57063,7 @@
     {
       "ca": "Obriu Fitxer/Carpeta",
       "en": "Open File/Folder",
+      "nl": "Open bestand/map",
       "uk": "Відкрити Файл/Теку",
       "xloc": [
         "default.handlebars->47->1541"
@@ -57893,6 +57908,7 @@
     },
     {
       "en": "PNG",
+      "nl": "PNG",
       "xloc": [
         "default-mobile.handlebars->dialog->3->dialog7->d7meshkvm->3->1->6->3->d7encoding->3",
         "default.handlebars->container->dialog->dialogBody->dialog7->d7meshkvm->9->d7encoding->3"
@@ -59137,6 +59153,7 @@
     },
     {
       "en": "Perform Intel&reg; AMT power on to PXE?",
+      "nl": "Intel&reg; AMT opstarten naar PXE?",
       "xloc": [
         "default.handlebars->47->1290"
       ]
@@ -59188,6 +59205,7 @@
     },
     {
       "en": "Perform Intel&reg; AMT reset to PXE?",
+      "nl": "Intel&reg; AMT reset naar PXE?",
       "xloc": [
         "default.handlebars->47->1292"
       ]
@@ -63169,6 +63187,7 @@
     {
       "ca": "Registres de relleus",
       "en": "Relay Logs",
+      "nl": "Relay Logboeken",
       "uk": "Журнал Ретрансляцій",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents->5",
@@ -64984,6 +65003,7 @@
     {
       "ca": "Elimina els registres de nodes",
       "en": "Remove Node Logs",
+      "nl": "Verwijder node Logboeken",
       "uk": "Журнал Видалення Вузлів",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents->15",
@@ -66846,6 +66866,7 @@
     {
       "ca": "Restaura les dreceres de teclat predeterminades",
       "en": "Restore Default Keyboard Shortcuts",
+      "nl": "Herstel standaard toetsenbord sneltoetsen",
       "uk": "Відновити стандартні комбінації клавіш",
       "xloc": [
         "default-mobile.handlebars->container->page_content->column_l->p10->p10dialog->5",
@@ -67427,6 +67448,7 @@
     {
       "ca": "Executeu registres d'ordres",
       "en": "Run Command Logs",
+      "nl": "Voer opdracht logboeken uit",
       "uk": "Журнал Запуску Команд",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents->9",
@@ -77820,6 +77842,7 @@
     },
     {
       "en": "TIFF",
+      "nl": "TIFF",
       "xloc": [
         "default-mobile.handlebars->dialog->3->dialog7->d7meshkvm->3->1->6->3->d7encoding->5",
         "default.handlebars->container->dialog->dialogBody->dialog7->d7meshkvm->9->d7encoding->5"
@@ -80143,6 +80166,7 @@
     {
       "ca": "Per eliminar un agent de malla, descarregueu el fitxer següent, feu clic amb el botó dret al fitxer \\\".mpkg\\\" i feu clic a \\\"Mostra el contingut del paquet\\\", després feu clic amb el botó dret a \\\"Uninstall.command\\\" i feu clic a \\\"Obre\\\"",
       "en": "To remove a mesh agent, download the file below, right click on the \\\".mpkg\\\" file and click \\\"Show Package Contents\\\", then right click on \\\"Uninstall.command\\\" and click \\\"Open\\\"",
+      "nl": "Om een ​​mesh-agent te verwijderen, downloadt u het onderstaande bestand, klikt u met de rechtermuisknop op het bestand \\\".mpkg\\\" en klikt u op \\\"Toon pakketinhoud\\\", klikt u vervolgens met de rechtermuisknop op \\\"Uninstall.command\\\" en klikt u op \\\"Openen\\\"",
       "uk": "Щоб видалити MeshAgent, завантажте файл нижче, клікнувши правою кнопкою миші на файл \\\".mpkg\\\" і натиснувши \\\"Show Package Contents\\\", потім клацніть правою кнопкою миші на \\\"Uninstall.command\\\" і натисніть \\\"Open\\\"",
       "xloc": [
         "default.handlebars->47->672"
@@ -81887,6 +81911,7 @@
     {
       "ca": "No es pot accedir a aquesta funció fins que s'hagi activat l'autenticació de dos factors. Això és necessari per a una seguretat addicional. Aneu a \\\"El meu compte\\\" i mireu la secció \\\"Seguretat del compte\\\".",
       "en": "Unable to access this feature until two-factor authentication is enabled. This is required for extra security. Go to the \\\"My Account\\\" and look at the \\\"Account Security\\\" section.",
+      "nl": "Kan deze functie niet gebruiken totdat twee-factor authenticatie is ingeschakeld. Dit is vereist voor extra beveiliging. Ga naar \\\"Mijn account\\\" en kijk naar de sectie \\\"Accountbeveiliging\\\".",
       "uk": "Неможливо отримати доступ до цієї властивості, доки не ввімкнено двофакторну автентифікацію. Це потрібно для додаткової безпеки. Перейдіть до \\\"Мій Акаунт\\\" і перегляньте розділ \\\"Безпека Акаунту\\\".",
       "xloc": [
         "default-mobile.handlebars->11->349",
@@ -82629,6 +82654,7 @@
     {
       "ca": "Versió universal de macOS Mesh Agent",
       "en": "Universal version of macOS Mesh Agent",
+      "nl": "Universele versie van macOS Mesh Agent",
       "uk": "Універсальна версія macOS MeshAgent",
       "xloc": [
         "default.handlebars->47->637",
@@ -86784,6 +86810,7 @@
     {
       "ca": "WEB",
       "en": "WEBP",
+      "nl": "WEBP",
       "xloc": [
         "default-mobile.handlebars->dialog->3->dialog7->d7meshkvm->3->1->6->3->d7encoding->7",
         "default.handlebars->container->dialog->dialogBody->dialog7->d7meshkvm->9->d7encoding->7"
@@ -88631,6 +88658,7 @@
     {
       "ca": "Windows ARM de 64 bits",
       "en": "Windows ARM 64bit",
+      "nl": "Windows ARM 64bit",
       "uk": "Windows ARM 64bit",
       "xloc": [
         "agentinvite.handlebars->container->column_l->5->1->twintabarm64"
@@ -90524,6 +90552,7 @@
     {
       "ca": "registre d'agents",
       "en": "agentlog",
+      "nl": "agentlogboek",
       "uk": "журнал агента",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
@@ -90686,15 +90715,12 @@
     {
       "ca": "càrrega per lots",
       "en": "batchupload",
+      "nl": "batchupload",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
         "default.handlebars->container->column_l->p3->3->1->0->5->p3filterevents",
         "default.handlebars->container->column_l->p31->3->1->0->5->p31filterevents"
       ]
-    },
-    {
-      "ca": "bl",
-      "en": "bl"
     },
     {
       "bs": "Pretraživač",
@@ -90811,16 +90837,9 @@
       ]
     },
     {
-      "ca": "cf",
-      "en": "cf"
-    },
-    {
-      "ca": "cf_2",
-      "en": "cf_2"
-    },
-    {
       "ca": "canvi de node",
       "en": "changenode",
+      "nl": "wijzig node",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
         "default.handlebars->container->column_l->p3->3->1->0->5->p3filterevents",
@@ -90946,11 +90965,6 @@
         "default-mobile.handlebars->container->page_content->column_l->p0->1->p0message->2->0",
         "default.handlebars->container->column_l->p0->p0message->2->0"
       ]
-    },
-    {
-      "ca": "color",
-      "en": "color",
-      "uk": "колір"
     },
     {
       "bs": "computerlist.json",
@@ -91099,10 +91113,6 @@
       "xloc": [
         "player.handlebars->3->44"
       ]
-    },
-    {
-      "ca": "de",
-      "en": "de"
     },
     {
       "bs": "desc:",
@@ -91281,11 +91291,6 @@
       ]
     },
     {
-      "ca": "correu electrònic",
-      "en": "email",
-      "uk": "е-пошта"
-    },
-    {
       "bs": "kodiranje",
       "ca": "codificació",
       "cs": "kódování",
@@ -91459,10 +91464,6 @@
         "default.handlebars->47->3316",
         "default.handlebars->47->3319"
       ]
-    },
-    {
-      "ca": "freescout-w",
-      "en": "freescout-w"
     },
     {
       "bs": "g:",
@@ -91761,14 +91762,6 @@
         "default.handlebars->47->1809",
         "default.handlebars->47->3032"
       ]
-    },
-    {
-      "ca": "https://support.wus-technik.com/modules/enduserportal/js/widget.js?v=1738",
-      "en": "https://support.wus-technik.com/modules/enduserportal/js/widget.js?v=1738"
-    },
-    {
-      "ca": "id",
-      "en": "id"
     },
     {
       "bs": "id, ime, email, kreiranje, zadnja prijava, grupe, authfaktori",
@@ -92142,11 +92135,6 @@
       ]
     },
     {
-      "ca": "local",
-      "en": "locale",
-      "uk": "локаль"
-    },
-    {
       "bs": "loginlogo.png",
       "ca": "loginlogo.png",
       "cs": "loginlogo.png",
@@ -92262,6 +92250,7 @@
     },
     {
       "en": "macOS (Universal)",
+      "nl": "macOS (Universeel)",
       "xloc": [
         "agentinvite.handlebars->container->column_l->5->1->tmacostab",
         "default.handlebars->47->638"
@@ -92444,6 +92433,7 @@
     {
       "ca": "manual",
       "en": "manual",
+      "nl": "handmatig",
       "uk": "мануал",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
@@ -92510,11 +92500,6 @@
         "default-mobile.handlebars->11->375",
         "default.handlebars->47->2507"
       ]
-    },
-    {
-      "ca": "nom",
-      "en": "name",
-      "uk": "ім'я"
     },
     {
       "bs": "noVNC",
@@ -92783,13 +92768,9 @@
       ]
     },
     {
-      "ca": "posició",
-      "en": "position",
-      "uk": "позиція"
-    },
-    {
       "ca": "registre de relleus",
       "en": "relaylog",
+      "nl": "relaylogboek",
       "uk": "журнал ретрансляцій",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
@@ -92800,6 +92781,7 @@
     {
       "ca": "removenode",
       "en": "removenode",
+      "nl": "verwijder node",
       "uk": "видалити вузол",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
@@ -92810,6 +92792,7 @@
     {
       "ca": "executar ordres",
       "en": "runcommands",
+      "nl": "voer opdrachten uit",
       "uk": "запуск команд",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
@@ -92848,10 +92831,6 @@
       ]
     },
     {
-      "ca": "samlcustomer_saml",
-      "en": "samlcustomer_saml"
-    },
-    {
       "bs": "ekran",
       "ca": "pantalla",
       "cs": "obrazovka",
@@ -92879,10 +92858,6 @@
       "xloc": [
         "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize"
       ]
-    },
-    {
-      "ca": "guió",
-      "en": "script"
     },
     {
       "bs": "servererrors.txt",
@@ -93202,6 +93177,7 @@
     {
       "ca": "veritat",
       "en": "true",
+      "nl": "waar",
       "xloc": [
         "default.handlebars->47->2761"
       ]
@@ -93515,6 +93491,7 @@
     },
     {
       "en": "x86-64bit version of macOS Mesh Agent",
+      "nl": "x86-64bit versie van de macOS Mesh Agent",
       "xloc": [
         "default.handlebars->47->629"
       ]
@@ -95492,6 +95469,7 @@
     {
       "ca": "{{{userSessionsSort}}}",
       "en": "{{{userSessionsSort}}}",
+      "nl": "{{{userSessionsSort}}}",
       "xloc": [
         "default-mobile.handlebars->11->62",
         "default.handlebars->47->119"
