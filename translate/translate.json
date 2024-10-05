@@ -1112,10 +1112,10 @@
       "zh-chs": "，",
       "zh-cht": "，",
       "xloc": [
-        "default-mobile.handlebars->11->1009",
-        "default-mobile.handlebars->11->802",
+        "default-mobile.handlebars->11->1011",
         "default-mobile.handlebars->11->804",
         "default-mobile.handlebars->11->806",
+        "default-mobile.handlebars->11->808",
         "default.handlebars->47->1006",
         "default.handlebars->47->1645",
         "default.handlebars->47->1647",
@@ -1293,7 +1293,7 @@
       "zh-cht": "，MQTT在線",
       "uk": ", MQTT працює",
       "xloc": [
-        "default-mobile.handlebars->11->911",
+        "default-mobile.handlebars->11->913",
         "default.handlebars->47->1755"
       ]
     },
@@ -2267,7 +2267,7 @@
       "zh-cht": "1個位元組",
       "uk": "1 байт",
       "xloc": [
-        "default-mobile.handlebars->11->1053",
+        "default-mobile.handlebars->11->1055",
         "default-mobile.handlebars->11->362",
         "default.handlebars->47->2492",
         "download.handlebars->3->1",
@@ -5355,7 +5355,7 @@
       "pl": "<b>Serwery DNS</b>",
       "uk": "<b>DNS Сервери</b>",
       "xloc": [
-        "default-mobile.handlebars->11->805",
+        "default-mobile.handlebars->11->807",
         "default.handlebars->47->1648"
       ]
     },
@@ -5719,7 +5719,7 @@
       "pl": "Wersja APK MeshAgent",
       "uk": "MeshAgent версія APK",
       "xloc": [
-        "default-mobile.handlebars->11->962",
+        "default-mobile.handlebars->11->964",
         "default.handlebars->47->646"
       ]
     },
@@ -5946,7 +5946,7 @@
       "zh-cht": "拒絕存取",
       "uk": "Доступ Відмовлено",
       "xloc": [
-        "default-mobile.handlebars->11->912",
+        "default-mobile.handlebars->11->914",
         "default.handlebars->47->1756"
       ]
     },
@@ -6197,7 +6197,7 @@
       "zh-cht": "帳號設定",
       "uk": "Налаштування Акаунту",
       "xloc": [
-        "default-mobile.handlebars->11->1020",
+        "default-mobile.handlebars->11->1022",
         "default.handlebars->47->3249"
       ]
     },
@@ -6448,7 +6448,7 @@
       "zh-cht": "達到帳戶限制。",
       "uk": "Досягнуто обмеження акаунту.",
       "xloc": [
-        "default-mobile.handlebars->11->1032",
+        "default-mobile.handlebars->11->1034",
         "default.handlebars->47->3261",
         "login-mobile.handlebars->5->6",
         "login.handlebars->5->8",
@@ -6731,7 +6731,7 @@
       "zh-cht": "指令",
       "uk": "Дія",
       "xloc": [
-        "default-mobile.handlebars->11->918",
+        "default-mobile.handlebars->11->920",
         "default.handlebars->47->1762",
         "default.handlebars->container->column_l->p42->p42tbl->1->0->8"
       ]
@@ -6946,7 +6946,7 @@
       "xloc": [
         "default-mobile.handlebars->11->505",
         "default-mobile.handlebars->11->507",
-        "default-mobile.handlebars->11->814",
+        "default-mobile.handlebars->11->816",
         "default.handlebars->47->1657",
         "default.handlebars->47->908",
         "default.handlebars->47->910"
@@ -7066,6 +7066,7 @@
       "zh-cht": "活躍用戶",
       "uk": "Активний Користувач",
       "xloc": [
+        "default-mobile.handlebars->11->777",
         "default.handlebars->47->961"
       ]
     },
@@ -7095,6 +7096,7 @@
       "zh-cht": "活躍用戶",
       "uk": "Користувачі Активні",
       "xloc": [
+        "default-mobile.handlebars->11->776",
         "default.handlebars->47->960"
       ]
     },
@@ -7698,7 +7700,7 @@
       "zh-cht": "新增用戶",
       "uk": "Додати Користувача",
       "xloc": [
-        "default-mobile.handlebars->11->944",
+        "default-mobile.handlebars->11->946",
         "default.handlebars->47->1075"
       ]
     },
@@ -7818,7 +7820,7 @@
       "zh-cht": "將用戶新增到裝置群",
       "uk": "Додати Користувача до Групи Пристроїв",
       "xloc": [
-        "default-mobile.handlebars->11->985"
+        "default-mobile.handlebars->11->987"
       ]
     },
     {
@@ -8658,7 +8660,7 @@
       "zh-cht": "管理員控制模式（ACM）",
       "uk": "Режим Керування Адміністратора (eng. ACM)",
       "xloc": [
-        "default-mobile.handlebars->11->816",
+        "default-mobile.handlebars->11->818",
         "default.handlebars->47->1659"
       ]
     },
@@ -8688,7 +8690,7 @@
       "zh-cht": "管理員憑證",
       "uk": "Облікові Дані Адміністратора",
       "xloc": [
-        "default-mobile.handlebars->11->822",
+        "default-mobile.handlebars->11->824",
         "default.handlebars->47->1665"
       ]
     },
@@ -8996,7 +8998,7 @@
       "uk": "Консоль Агента",
       "xloc": [
         "default-mobile.handlebars->11->605",
-        "default-mobile.handlebars->11->991",
+        "default-mobile.handlebars->11->993",
         "default.handlebars->47->2380",
         "default.handlebars->47->806"
       ]
@@ -9670,7 +9672,7 @@
       "zh-cht": "代理離線",
       "uk": "Агент офлайн",
       "xloc": [
-        "default-mobile.handlebars->11->910",
+        "default-mobile.handlebars->11->912",
         "default.handlebars->47->1754"
       ]
     },
@@ -9700,7 +9702,7 @@
       "zh-cht": "代理在線",
       "uk": "Агент онлайн",
       "xloc": [
-        "default-mobile.handlebars->11->909",
+        "default-mobile.handlebars->11->911",
         "default.handlebars->47->1753"
       ]
     },
@@ -10785,7 +10787,7 @@
       "zh-cht": "Android APK",
       "uk": "Android APK",
       "xloc": [
-        "default-mobile.handlebars->11->963",
+        "default-mobile.handlebars->11->965",
         "default.handlebars->47->645"
       ]
     },
@@ -10873,7 +10875,7 @@
       "zh-cht": "安卓安裝",
       "uk": "Інсталяція Android",
       "xloc": [
-        "default-mobile.handlebars->11->965"
+        "default-mobile.handlebars->11->967"
       ]
     },
     {
@@ -10891,7 +10893,7 @@
       "nl": "Android Versie",
       "uk": "Версія Android",
       "xloc": [
-        "default-mobile.handlebars->11->791",
+        "default-mobile.handlebars->11->793",
         "default.handlebars->47->1624"
       ]
     },
@@ -12006,7 +12008,7 @@
       "zh-cht": "你確定要刪除群{0}嗎？刪除裝置群還將刪除該群中有關裝置的所有訊息。",
       "uk": "Ви впевнені, що бажаєте видалити групу {0}? Видалення групи пристроїв також видалить всю інформацію про пристрої в цій групі.",
       "xloc": [
-        "default-mobile.handlebars->11->951",
+        "default-mobile.handlebars->11->953",
         "default.handlebars->47->2291"
       ]
     },
@@ -13241,7 +13243,7 @@
       "zh-cht": "的BIOS",
       "uk": "BIOS",
       "xloc": [
-        "default-mobile.handlebars->11->831",
+        "default-mobile.handlebars->11->833",
         "default.handlebars->47->1674"
       ]
     },
@@ -13897,7 +13899,7 @@
       "nl": "BitLocker",
       "uk": "BitLocker",
       "xloc": [
-        "default-mobile.handlebars->11->887",
+        "default-mobile.handlebars->11->889",
         "default.handlebars->47->1730"
       ]
     },
@@ -13908,7 +13910,7 @@
       "pl": "Informacje o BitLocker",
       "uk": "Інформація о BitLocker",
       "xloc": [
-        "default-mobile.handlebars->11->908",
+        "default-mobile.handlebars->11->910",
         "default.handlebars->47->1751"
       ]
     },
@@ -13938,7 +13940,7 @@
       "zh-cht": "引導加載程序",
       "uk": "Завантажувач",
       "xloc": [
-        "default-mobile.handlebars->11->788",
+        "default-mobile.handlebars->11->790",
         "default.handlebars->47->1621"
       ]
     },
@@ -14480,9 +14482,9 @@
       "en": "CD-ROM",
       "nl": "CD-ROM",
       "xloc": [
-        "default-mobile.handlebars->11->880",
-        "default-mobile.handlebars->11->892",
-        "default-mobile.handlebars->11->899",
+        "default-mobile.handlebars->11->882",
+        "default-mobile.handlebars->11->894",
+        "default-mobile.handlebars->11->901",
         "default.handlebars->47->1723",
         "default.handlebars->47->1735",
         "default.handlebars->47->1742"
@@ -14662,7 +14664,7 @@
       "zh-cht": "CPU",
       "uk": "ЦП",
       "xloc": [
-        "default-mobile.handlebars->11->837",
+        "default-mobile.handlebars->11->839",
         "default.handlebars->47->1597",
         "default.handlebars->47->1680",
         "default.handlebars->47->3347",
@@ -15135,14 +15137,14 @@
       "zh-cht": "容量",
       "uk": "Ємність",
       "xloc": [
-        "default-mobile.handlebars->11->855",
-        "default-mobile.handlebars->11->861",
-        "default-mobile.handlebars->11->867",
-        "default-mobile.handlebars->11->872",
+        "default-mobile.handlebars->11->857",
+        "default-mobile.handlebars->11->863",
+        "default-mobile.handlebars->11->869",
         "default-mobile.handlebars->11->874",
-        "default-mobile.handlebars->11->877",
-        "default-mobile.handlebars->11->889",
-        "default-mobile.handlebars->11->896",
+        "default-mobile.handlebars->11->876",
+        "default-mobile.handlebars->11->879",
+        "default-mobile.handlebars->11->891",
+        "default-mobile.handlebars->11->898",
         "default.handlebars->47->1698",
         "default.handlebars->47->1704",
         "default.handlebars->47->1710",
@@ -15179,9 +15181,9 @@
       "zh-cht": "容量/速度",
       "uk": "Ємність / Швидкість",
       "xloc": [
-        "default-mobile.handlebars->11->853",
-        "default-mobile.handlebars->11->859",
-        "default-mobile.handlebars->11->865",
+        "default-mobile.handlebars->11->855",
+        "default-mobile.handlebars->11->861",
+        "default-mobile.handlebars->11->867",
         "default.handlebars->47->1696",
         "default.handlebars->47->1702",
         "default.handlebars->47->1708"
@@ -15193,9 +15195,9 @@
       "nl": "Resterende capaciteit",
       "uk": "Залишок ємності",
       "xloc": [
-        "default-mobile.handlebars->11->878",
-        "default-mobile.handlebars->11->890",
-        "default-mobile.handlebars->11->897",
+        "default-mobile.handlebars->11->880",
+        "default-mobile.handlebars->11->892",
+        "default-mobile.handlebars->11->899",
         "default.handlebars->47->1721",
         "default.handlebars->47->1733",
         "default.handlebars->47->1740"
@@ -16063,8 +16065,8 @@
       "zh-cht": "聊天並通知",
       "uk": "Чат і Сповіщення",
       "xloc": [
-        "default-mobile.handlebars->11->1001",
-        "default-mobile.handlebars->11->981",
+        "default-mobile.handlebars->11->1003",
+        "default-mobile.handlebars->11->983",
         "default.handlebars->47->2353",
         "default.handlebars->47->2391"
       ]
@@ -16095,7 +16097,7 @@
       "zh-cht": "聊天請求，點擊這裡接受。",
       "uk": "Запит на чат, натисніть тут, щоб прийняти",
       "xloc": [
-        "default-mobile.handlebars->11->1033",
+        "default-mobile.handlebars->11->1035",
         "default.handlebars->47->3262"
       ]
     },
@@ -16844,7 +16846,7 @@
       "zh-cht": "全部清除",
       "uk": "Очистити все",
       "xloc": [
-        "default-mobile.handlebars->11->1016",
+        "default-mobile.handlebars->11->1018",
         "default.handlebars->47->3245"
       ]
     },
@@ -16904,7 +16906,7 @@
       "zh-cht": "清除核心",
       "uk": "Очистити ядро",
       "xloc": [
-        "default-mobile.handlebars->11->920",
+        "default-mobile.handlebars->11->922",
         "default.handlebars->47->1764"
       ]
     },
@@ -16963,7 +16965,7 @@
       "zh-cht": "清除此通知",
       "uk": "Очистити це сповіщення",
       "xloc": [
-        "default-mobile.handlebars->11->1015",
+        "default-mobile.handlebars->11->1017",
         "default.handlebars->47->3244"
       ]
     },
@@ -17398,7 +17400,7 @@
       "zh-cht": "客戶端控制模式（CCM）",
       "uk": "Режим керування клієнтом (eng. CCM)",
       "xloc": [
-        "default-mobile.handlebars->11->815",
+        "default-mobile.handlebars->11->817",
         "default.handlebars->47->1658"
       ]
     },
@@ -17814,7 +17816,7 @@
       "zh-cht": "指令",
       "uk": "Команди",
       "xloc": [
-        "default-mobile.handlebars->11->1003",
+        "default-mobile.handlebars->11->1005",
         "default.handlebars->47->1138",
         "default.handlebars->47->1163",
         "default.handlebars->47->2393"
@@ -17957,7 +17959,7 @@
       "zh-cht": "編譯時間",
       "uk": "Час компіляції",
       "xloc": [
-        "default-mobile.handlebars->11->784",
+        "default-mobile.handlebars->11->786",
         "default.handlebars->47->1617"
       ]
     },
@@ -18085,7 +18087,7 @@
       "uk": "Підтвердити",
       "xloc": [
         "default-mobile.handlebars->11->623",
-        "default-mobile.handlebars->11->952",
+        "default-mobile.handlebars->11->954",
         "default.handlebars->47->1310",
         "default.handlebars->47->1319",
         "default.handlebars->47->2292",
@@ -18984,7 +18986,7 @@
       "zh-cht": "確認刪除用戶{0}？",
       "uk": "Підтвердити видалення користувача {0}?",
       "xloc": [
-        "default-mobile.handlebars->11->1012"
+        "default-mobile.handlebars->11->1014"
       ]
     },
     {
@@ -19522,7 +19524,7 @@
       "zh-cht": "現在已連接",
       "uk": "Підключено зараз",
       "xloc": [
-        "default-mobile.handlebars->11->779",
+        "default-mobile.handlebars->11->781",
         "default.handlebars->47->1612"
       ]
     },
@@ -21833,7 +21835,7 @@
       "zh-cht": "當前密碼不正確。",
       "uk": "Поточний пароль неправильний.",
       "xloc": [
-        "default-mobile.handlebars->11->1043",
+        "default-mobile.handlebars->11->1045",
         "default.handlebars->47->3272"
       ]
     },
@@ -22553,8 +22555,8 @@
       "zh-cht": "刪除群組",
       "uk": "Видалити Групу",
       "xloc": [
-        "default-mobile.handlebars->11->950",
-        "default-mobile.handlebars->11->953",
+        "default-mobile.handlebars->11->952",
+        "default-mobile.handlebars->11->955",
         "default.handlebars->47->2252",
         "default.handlebars->47->2293"
       ]
@@ -23266,9 +23268,9 @@
         "default-mobile.handlebars->11->491",
         "default-mobile.handlebars->11->492",
         "default-mobile.handlebars->11->631",
-        "default-mobile.handlebars->11->793",
-        "default-mobile.handlebars->11->936",
-        "default-mobile.handlebars->11->959",
+        "default-mobile.handlebars->11->795",
+        "default-mobile.handlebars->11->938",
+        "default-mobile.handlebars->11->961",
         "default.handlebars->47->1364",
         "default.handlebars->47->158",
         "default.handlebars->47->1626",
@@ -23984,7 +23986,7 @@
       "zh-cht": "裝置",
       "uk": "Пристрій",
       "xloc": [
-        "default-mobile.handlebars->11->787",
+        "default-mobile.handlebars->11->789",
         "default.handlebars->47->1620",
         "default.handlebars->47->1824",
         "default.handlebars->47->2333",
@@ -24200,7 +24202,7 @@
       "uk": "Група Пристроїв",
       "xloc": [
         "agent-translations.json",
-        "default-mobile.handlebars->11->1021",
+        "default-mobile.handlebars->11->1023",
         "default.handlebars->47->2328",
         "default.handlebars->47->2331",
         "default.handlebars->47->2332",
@@ -24240,7 +24242,7 @@
       "zh-cht": "裝置群用戶",
       "uk": "Користувач Групи Пристроїв",
       "xloc": [
-        "default-mobile.handlebars->11->1010",
+        "default-mobile.handlebars->11->1012",
         "default.handlebars->47->2403"
       ]
     },
@@ -24456,7 +24458,7 @@
       "zh-cht": "設備配對鏈接",
       "uk": "Посилання на Спарювання Пристроїв",
       "xloc": [
-        "default-mobile.handlebars->11->964"
+        "default-mobile.handlebars->11->966"
       ]
     },
     {
@@ -28551,11 +28553,11 @@
       "zh-cht": "編輯裝置群",
       "uk": "Редагувати Групу Пристроїв",
       "xloc": [
-        "default-mobile.handlebars->11->954",
-        "default-mobile.handlebars->11->957",
-        "default-mobile.handlebars->11->960",
-        "default-mobile.handlebars->11->967",
-        "default-mobile.handlebars->11->987",
+        "default-mobile.handlebars->11->956",
+        "default-mobile.handlebars->11->959",
+        "default-mobile.handlebars->11->962",
+        "default-mobile.handlebars->11->969",
+        "default-mobile.handlebars->11->989",
         "default.handlebars->47->2294",
         "default.handlebars->47->2297",
         "default.handlebars->47->2300",
@@ -28678,7 +28680,7 @@
       "zh-cht": "編輯裝置筆記",
       "uk": "Редагувати Нотатки Пристрою",
       "xloc": [
-        "default-mobile.handlebars->11->979",
+        "default-mobile.handlebars->11->981",
         "default.handlebars->47->2351"
       ]
     },
@@ -28861,7 +28863,7 @@
       "zh-cht": "編輯筆記",
       "uk": "Редагувати Примітки",
       "xloc": [
-        "default-mobile.handlebars->11->994",
+        "default-mobile.handlebars->11->996",
         "default.handlebars->47->2383"
       ]
     },
@@ -29540,7 +29542,7 @@
       "zh-cht": "不允許使用電子郵件域 \\\"{0}\\\"。只允許 ({1})",
       "uk": "Домен е-пошти \\\"{0}\\\" заборонено. Дозволено лише ({1}).",
       "xloc": [
-        "default-mobile.handlebars->11->1052",
+        "default-mobile.handlebars->11->1054",
         "default.handlebars->47->3281"
       ]
     },
@@ -29742,7 +29744,7 @@
       "zh-cht": "電郵已發送。",
       "uk": "Е-пошту надіслано.",
       "xloc": [
-        "default-mobile.handlebars->11->1036",
+        "default-mobile.handlebars->11->1038",
         "default.handlebars->47->3265",
         "login-mobile.handlebars->5->2",
         "login.handlebars->5->2",
@@ -30124,7 +30126,7 @@
       "zh-cht": "已啟用",
       "uk": "Увімкнено",
       "xloc": [
-        "default-mobile.handlebars->11->883",
+        "default-mobile.handlebars->11->885",
         "default.handlebars->47->130",
         "default.handlebars->47->1726",
         "default.handlebars->47->3139"
@@ -30285,7 +30287,7 @@
       "nl": "Versleuteling wordt uitgevoerd",
       "uk": "Виконується Шифрування",
       "xloc": [
-        "default-mobile.handlebars->11->885",
+        "default-mobile.handlebars->11->887",
         "default.handlebars->47->1728"
       ]
     },
@@ -31445,7 +31447,7 @@
       "zh-cht": "錯誤，邀請碼 \\\"{0}\\\" 已在使用中。",
       "uk": "Помилка, код запрошення \\\"{0}\\\" уже використовується.",
       "xloc": [
-        "default-mobile.handlebars->11->1044",
+        "default-mobile.handlebars->11->1046",
         "default.handlebars->47->3273"
       ]
     },
@@ -31475,7 +31477,7 @@
       "zh-cht": "錯誤，密碼未更改。",
       "uk": "Помилка, пароль не змінено.",
       "xloc": [
-        "default-mobile.handlebars->11->1041",
+        "default-mobile.handlebars->11->1043",
         "default.handlebars->47->3270"
       ]
     },
@@ -31505,7 +31507,7 @@
       "zh-cht": "錯誤，無法更改為常用密碼。",
       "uk": "Помилка, неможливо змінити пароль на широко використовуваний.",
       "xloc": [
-        "default-mobile.handlebars->11->1040",
+        "default-mobile.handlebars->11->1042",
         "default.handlebars->47->3269"
       ]
     },
@@ -31535,7 +31537,7 @@
       "zh-cht": "錯誤，無法更改為以前使用的密碼。",
       "uk": "Помилка, неможливо змінити на раніше використаний пароль.",
       "xloc": [
-        "default-mobile.handlebars->11->1039",
+        "default-mobile.handlebars->11->1041",
         "default.handlebars->47->3268"
       ]
     },
@@ -32373,7 +32375,7 @@
       "zh-cht": "更改電子郵件地址失敗，另一個帳戶已在使用：{0}。",
       "uk": "Не вдалося змінити адресу е-пошти, інший акаунт її вже використовує: {0}.",
       "xloc": [
-        "default-mobile.handlebars->11->1035",
+        "default-mobile.handlebars->11->1037",
         "default.handlebars->47->3264"
       ]
     },
@@ -32859,9 +32861,9 @@
       "pl": "System Plików",
       "uk": "Файлова система",
       "xloc": [
-        "default-mobile.handlebars->11->881",
-        "default-mobile.handlebars->11->893",
-        "default-mobile.handlebars->11->900",
+        "default-mobile.handlebars->11->883",
+        "default-mobile.handlebars->11->895",
+        "default-mobile.handlebars->11->902",
         "default.handlebars->47->1724",
         "default.handlebars->47->1736",
         "default.handlebars->47->1743"
@@ -34433,9 +34435,9 @@
       "uk": "Повноправний Адміністратор",
       "xloc": [
         "default-mobile.handlebars->11->346",
-        "default-mobile.handlebars->11->948",
-        "default-mobile.handlebars->11->966",
-        "default-mobile.handlebars->11->986",
+        "default-mobile.handlebars->11->950",
+        "default-mobile.handlebars->11->968",
+        "default-mobile.handlebars->11->988",
         "default.handlebars->47->2116",
         "default.handlebars->47->2336",
         "default.handlebars->47->2808"
@@ -34680,7 +34682,7 @@
       "nl": "Volledig gedecodeerd",
       "uk": "Повністю Розшифрований",
       "xloc": [
-        "default-mobile.handlebars->11->884",
+        "default-mobile.handlebars->11->886",
         "default.handlebars->47->1727"
       ]
     },
@@ -34690,7 +34692,7 @@
       "nl": "Volledig gecodeerd",
       "uk": "Повністю Зашифрований",
       "xloc": [
-        "default-mobile.handlebars->11->886",
+        "default-mobile.handlebars->11->888",
         "default.handlebars->47->1729"
       ]
     },
@@ -34749,7 +34751,7 @@
       "zh-cht": "GPU",
       "uk": "GPU",
       "xloc": [
-        "default-mobile.handlebars->11->838",
+        "default-mobile.handlebars->11->840",
         "default.handlebars->47->1681"
       ]
     },
@@ -34899,7 +34901,7 @@
       "zh-cht": "網關：{0}",
       "uk": "Шлюз: {0}",
       "xloc": [
-        "default-mobile.handlebars->11->800",
+        "default-mobile.handlebars->11->802",
         "default.handlebars->47->1643"
       ]
     },
@@ -36792,7 +36794,7 @@
       "zh-cht": "強行斷開代理",
       "uk": "Жорстке відключення агента",
       "xloc": [
-        "default-mobile.handlebars->11->925",
+        "default-mobile.handlebars->11->927",
         "default.handlebars->47->1769"
       ]
     },
@@ -37526,8 +37528,8 @@
         "default-mobile.handlebars->11->487",
         "default-mobile.handlebars->11->489",
         "default-mobile.handlebars->11->630",
-        "default-mobile.handlebars->11->790",
-        "default-mobile.handlebars->11->941",
+        "default-mobile.handlebars->11->792",
+        "default-mobile.handlebars->11->943",
         "default.handlebars->47->1363",
         "default.handlebars->47->1623",
         "default.handlebars->47->2105",
@@ -37911,7 +37913,7 @@
       "zh-cht": "IP-KVM 設備",
       "uk": "Пристрій IP-KVM",
       "xloc": [
-        "default-mobile.handlebars->11->933",
+        "default-mobile.handlebars->11->935",
         "default.handlebars->47->2158"
       ]
     },
@@ -37941,7 +37943,7 @@
       "zh-cht": "通過代理中繼的 IP-KVM 設備",
       "uk": "Пристрій IP-KVM ретранслюється через агента",
       "xloc": [
-        "default-mobile.handlebars->11->934",
+        "default-mobile.handlebars->11->936",
         "default.handlebars->47->2159"
       ]
     },
@@ -38059,7 +38061,7 @@
       "zh-cht": "IP：{0}",
       "uk": "IP: {0}",
       "xloc": [
-        "default-mobile.handlebars->11->798",
+        "default-mobile.handlebars->11->800",
         "default.handlebars->47->1634",
         "default.handlebars->47->1641"
       ]
@@ -38119,7 +38121,7 @@
       "zh-cht": "IPv4層",
       "uk": "IPv4 рівень",
       "xloc": [
-        "default-mobile.handlebars->11->801",
+        "default-mobile.handlebars->11->803",
         "default.handlebars->47->1631",
         "default.handlebars->47->1633",
         "default.handlebars->47->1644"
@@ -38241,7 +38243,7 @@
       "zh-cht": "IPv6層",
       "uk": "IPv6 рівень",
       "xloc": [
-        "default-mobile.handlebars->11->803",
+        "default-mobile.handlebars->11->805",
         "default.handlebars->47->1646"
       ]
     },
@@ -38419,10 +38421,10 @@
       "zh-cht": "識別符",
       "uk": "Ідентифікатор",
       "xloc": [
-        "default-mobile.handlebars->11->789",
-        "default-mobile.handlebars->11->810",
-        "default-mobile.handlebars->11->836",
-        "default-mobile.handlebars->11->904",
+        "default-mobile.handlebars->11->791",
+        "default-mobile.handlebars->11->812",
+        "default-mobile.handlebars->11->838",
+        "default-mobile.handlebars->11->906",
         "default.handlebars->47->1622",
         "default.handlebars->47->1653",
         "default.handlebars->47->1679",
@@ -39394,7 +39396,7 @@
       "zh-cht": "在此設備上安裝",
       "uk": "Інсталювати на цьому пристрої",
       "xloc": [
-        "default-mobile.handlebars->11->945"
+        "default-mobile.handlebars->11->947"
       ]
     },
     {
@@ -39423,7 +39425,7 @@
       "zh-cht": "在您的 Android 設備上安裝 MeshCentral Agent。安裝後，單擊配對鏈接將您的設備連接到此服務器。",
       "uk": "Інсталювати MeshCentral Agent на свій пристрій Android. Після інсталювання клікніть посилання для сполучення, щоб підключити пристрій до цього сервера.",
       "xloc": [
-        "default-mobile.handlebars->11->961"
+        "default-mobile.handlebars->11->963"
       ]
     },
     {
@@ -40760,7 +40762,7 @@
       "zh-cht": "僅限Intel&reg; AMT，無代理",
       "uk": "Лише Intel&reg; AMT, без агента",
       "xloc": [
-        "default-mobile.handlebars->11->929",
+        "default-mobile.handlebars->11->931",
         "default.handlebars->47->2099",
         "default.handlebars->47->2154"
       ]
@@ -40884,7 +40886,7 @@
       "zh-cht": "Intel &reg; Active Management Technology（Intel&reg; AMT）",
       "uk": "Технологія Intel&reg; Active Management (Intel&reg; AMT)",
       "xloc": [
-        "default-mobile.handlebars->11->826",
+        "default-mobile.handlebars->11->828",
         "default.handlebars->47->1669"
       ]
     },
@@ -41032,7 +41034,7 @@
       "zh-cht": "英特爾&reg; 標準可管理性（英特爾&reg; SM）",
       "uk": "Стандартне Управління Intel&reg; (Intel&reg; SM)",
       "xloc": [
-        "default-mobile.handlebars->11->825",
+        "default-mobile.handlebars->11->827",
         "default.handlebars->47->1668"
       ]
     },
@@ -41889,7 +41891,7 @@
       "zh-cht": "短信無效",
       "uk": "Хибне SMS повідомлення",
       "xloc": [
-        "default-mobile.handlebars->11->1047",
+        "default-mobile.handlebars->11->1049",
         "default.handlebars->47->3276"
       ]
     },
@@ -41979,7 +41981,7 @@
       "zh-cht": "無效域",
       "uk": "Хибний домен",
       "xloc": [
-        "default-mobile.handlebars->11->1027",
+        "default-mobile.handlebars->11->1029",
         "default.handlebars->47->3256"
       ]
     },
@@ -42035,7 +42037,7 @@
       "zh-cht": "不合規電郵",
       "uk": "Хибна е-пошта",
       "xloc": [
-        "default-mobile.handlebars->11->1026",
+        "default-mobile.handlebars->11->1028",
         "default.handlebars->47->3255"
       ]
     },
@@ -42209,7 +42211,7 @@
       "zh-cht": "無效的密碼",
       "uk": "Хибний пароль",
       "xloc": [
-        "default-mobile.handlebars->11->1025",
+        "default-mobile.handlebars->11->1027",
         "default-mobile.handlebars->11->88",
         "default.handlebars->47->3254",
         "default.handlebars->47->327"
@@ -42258,7 +42260,7 @@
       "zh-cht": "無效的網站權限",
       "uk": "Хибні дозволи сайту",
       "xloc": [
-        "default-mobile.handlebars->11->1028",
+        "default-mobile.handlebars->11->1030",
         "default.handlebars->47->3257"
       ]
     },
@@ -42348,7 +42350,7 @@
       "zh-cht": "無效的用戶名",
       "uk": "Хибне ім'я користувача",
       "xloc": [
-        "default-mobile.handlebars->11->1024",
+        "default-mobile.handlebars->11->1026",
         "default.handlebars->47->3253"
       ]
     },
@@ -42606,7 +42608,7 @@
       "zh-cht": "邀請碼",
       "uk": "Коди запрошень",
       "xloc": [
-        "default-mobile.handlebars->11->1022",
+        "default-mobile.handlebars->11->1024",
         "default.handlebars->47->2198",
         "default.handlebars->47->2410",
         "default.handlebars->47->2421",
@@ -42799,7 +42801,7 @@
       "pl": "Aktywny",
       "uk": "Активовано",
       "xloc": [
-        "default-mobile.handlebars->11->843",
+        "default-mobile.handlebars->11->845",
         "default.handlebars->47->1686"
       ]
     },
@@ -42810,7 +42812,7 @@
       "pl": "Włączony",
       "uk": "Увімкнено",
       "xloc": [
-        "default-mobile.handlebars->11->846",
+        "default-mobile.handlebars->11->848",
         "default.handlebars->47->1689"
       ]
     },
@@ -42821,7 +42823,7 @@
       "pl": "Jest Własnością",
       "uk": "Належить",
       "xloc": [
-        "default-mobile.handlebars->11->849",
+        "default-mobile.handlebars->11->851",
         "default.handlebars->47->1692"
       ]
     },
@@ -43667,7 +43669,7 @@
       "zh-cht": "已知的",
       "uk": "Відоме як",
       "xloc": [
-        "default-mobile.handlebars->11->824",
+        "default-mobile.handlebars->11->826",
         "default.handlebars->47->1667"
       ]
     },
@@ -44404,9 +44406,9 @@
       "zh-cht": "上次代理地址",
       "uk": "IP-адреса агента востаннє",
       "xloc": [
-        "default-mobile.handlebars->11->781",
-        "default-mobile.handlebars->11->782",
         "default-mobile.handlebars->11->783",
+        "default-mobile.handlebars->11->784",
+        "default-mobile.handlebars->11->785",
         "default.handlebars->47->150",
         "default.handlebars->47->152",
         "default.handlebars->47->154",
@@ -44441,8 +44443,8 @@
       "zh-cht": "上次代理連接",
       "uk": "Підключення агента востаннє",
       "xloc": [
-        "default-mobile.handlebars->11->778",
         "default-mobile.handlebars->11->780",
+        "default-mobile.handlebars->11->782",
         "default.handlebars->47->149",
         "default.handlebars->47->1611",
         "default.handlebars->47->1613"
@@ -45471,7 +45473,7 @@
       "zh-cht": "有限輸入",
       "uk": "Обмежене Введення",
       "xloc": [
-        "default-mobile.handlebars->11->999",
+        "default-mobile.handlebars->11->1001",
         "default.handlebars->47->1127",
         "default.handlebars->47->1152",
         "default.handlebars->47->2389"
@@ -45503,7 +45505,7 @@
       "zh-cht": "僅有限輸入",
       "uk": "Лише Обмежені Можливості Вводу",
       "xloc": [
-        "default-mobile.handlebars->11->972",
+        "default-mobile.handlebars->11->974",
         "default.handlebars->47->2342"
       ]
     },
@@ -46607,7 +46609,7 @@
       "zh-cht": "本地設備，無代理",
       "uk": "Локальні пристрої, без агента",
       "xloc": [
-        "default-mobile.handlebars->11->931",
+        "default-mobile.handlebars->11->933",
         "default.handlebars->47->2093",
         "default.handlebars->47->2156"
       ]
@@ -47655,8 +47657,8 @@
       "zh-cht": "MAC層",
       "uk": "MAC рівень",
       "xloc": [
-        "default-mobile.handlebars->11->794",
         "default-mobile.handlebars->11->796",
+        "default-mobile.handlebars->11->798",
         "default.handlebars->47->1627",
         "default.handlebars->47->1629",
         "default.handlebars->47->1637",
@@ -47719,7 +47721,7 @@
       "zh-cht": "MAC：{0}",
       "uk": "MAC: {0}",
       "xloc": [
-        "default-mobile.handlebars->11->797",
+        "default-mobile.handlebars->11->799",
         "default.handlebars->47->1630",
         "default.handlebars->47->1640"
       ]
@@ -47750,7 +47752,7 @@
       "zh-cht": "MAC：{0}，網關：{1}",
       "uk": "MAC: {0}, шлюз: {1}",
       "xloc": [
-        "default-mobile.handlebars->11->795",
+        "default-mobile.handlebars->11->797",
         "default.handlebars->47->1628",
         "default.handlebars->47->1638"
       ]
@@ -47928,8 +47930,8 @@
       "xloc": [
         "default-mobile.handlebars->11->473",
         "default-mobile.handlebars->11->530",
-        "default-mobile.handlebars->11->913",
         "default-mobile.handlebars->11->915",
+        "default-mobile.handlebars->11->917",
         "default-mobile.handlebars->container->page_content->column_l->p10->p10console->consoleTable->1->4->1->1->1->0->p15outputselecttd->p15outputselect->p15outputselect2",
         "default.handlebars->47->1757",
         "default.handlebars->47->1759",
@@ -48549,8 +48551,8 @@
       "zh-cht": "管理裝置群電腦",
       "uk": "Керувати Комп'ютерами Групи Пристроїв",
       "xloc": [
-        "default-mobile.handlebars->11->969",
-        "default-mobile.handlebars->11->989",
+        "default-mobile.handlebars->11->971",
+        "default-mobile.handlebars->11->991",
         "default.handlebars->47->2339",
         "default.handlebars->47->2378"
       ]
@@ -48581,8 +48583,8 @@
       "zh-cht": "管理裝置群用戶",
       "uk": "Керувати Користувачами Групи Пристроїв",
       "xloc": [
-        "default-mobile.handlebars->11->968",
-        "default-mobile.handlebars->11->988",
+        "default-mobile.handlebars->11->970",
+        "default-mobile.handlebars->11->990",
         "default.handlebars->47->2338",
         "default.handlebars->47->2377"
       ]
@@ -48983,7 +48985,7 @@
       "zh-cht": "使用軟體代理進行管理",
       "uk": "Керується програмним агентом",
       "xloc": [
-        "default-mobile.handlebars->11->930",
+        "default-mobile.handlebars->11->932",
         "default.handlebars->47->2155"
       ]
     },
@@ -49086,7 +49088,7 @@
       "pl": "ID Producenta",
       "uk": "ID Виробника",
       "xloc": [
-        "default-mobile.handlebars->11->841",
+        "default-mobile.handlebars->11->843",
         "default.handlebars->47->1684"
       ]
     },
@@ -49097,7 +49099,7 @@
       "pl": "Wersja Wydania",
       "uk": "Версія Виробника",
       "xloc": [
-        "default-mobile.handlebars->11->842",
+        "default-mobile.handlebars->11->844",
         "default.handlebars->47->1685"
       ]
     },
@@ -49276,7 +49278,7 @@
       "zh-cht": "掩碼：{0}",
       "uk": "Маска: {0}",
       "xloc": [
-        "default-mobile.handlebars->11->799",
+        "default-mobile.handlebars->11->801",
         "default.handlebars->47->1642"
       ]
     },
@@ -49458,9 +49460,9 @@
       "zh-cht": "記憶體",
       "uk": "Пам'ять",
       "xloc": [
-        "default-mobile.handlebars->11->858",
-        "default-mobile.handlebars->11->864",
-        "default-mobile.handlebars->11->870",
+        "default-mobile.handlebars->11->860",
+        "default-mobile.handlebars->11->866",
+        "default-mobile.handlebars->11->872",
         "default.handlebars->47->1598",
         "default.handlebars->47->1701",
         "default.handlebars->47->1707",
@@ -49498,8 +49500,8 @@
         "agentinvite.handlebars->3->14",
         "default-mobile.handlebars->11->502",
         "default-mobile.handlebars->11->557",
-        "default-mobile.handlebars->11->777",
-        "default-mobile.handlebars->11->785",
+        "default-mobile.handlebars->11->779",
+        "default-mobile.handlebars->11->787",
         "default.handlebars->47->1610",
         "default.handlebars->47->1618",
         "default.handlebars->47->609",
@@ -49543,7 +49545,7 @@
       "zh-cht": "網格代理控制台",
       "uk": "Консоль Mesh Agent",
       "xloc": [
-        "default-mobile.handlebars->11->976",
+        "default-mobile.handlebars->11->978",
         "default.handlebars->47->2348"
       ]
     },
@@ -51285,7 +51287,7 @@
       "zh-cht": "移動設備",
       "uk": "Мобільний Пристрій",
       "xloc": [
-        "default-mobile.handlebars->11->792",
+        "default-mobile.handlebars->11->794",
         "default.handlebars->47->1625"
       ]
     },
@@ -51325,7 +51327,7 @@
       "pl": "Tryb",
       "uk": "Режим",
       "xloc": [
-        "default-mobile.handlebars->11->830",
+        "default-mobile.handlebars->11->832",
         "default.handlebars->47->1673"
       ]
     },
@@ -51355,8 +51357,8 @@
       "zh-cht": "模型",
       "uk": "Модель",
       "xloc": [
-        "default-mobile.handlebars->11->786",
-        "default-mobile.handlebars->11->871",
+        "default-mobile.handlebars->11->788",
+        "default-mobile.handlebars->11->873",
         "default.handlebars->47->1619",
         "default.handlebars->47->1714",
         "default.handlebars->47->2102"
@@ -51474,7 +51476,7 @@
       "zh-cht": "母板",
       "uk": "Материнська Плата",
       "xloc": [
-        "default-mobile.handlebars->11->839",
+        "default-mobile.handlebars->11->841",
         "default.handlebars->47->1682"
       ]
     },
@@ -52364,9 +52366,9 @@
         "default-mobile.handlebars->11->338",
         "default-mobile.handlebars->11->485",
         "default-mobile.handlebars->11->740",
-        "default-mobile.handlebars->11->833",
-        "default-mobile.handlebars->11->935",
-        "default-mobile.handlebars->11->958",
+        "default-mobile.handlebars->11->835",
+        "default-mobile.handlebars->11->937",
+        "default-mobile.handlebars->11->960",
         "default.handlebars->47->1437",
         "default.handlebars->47->1453",
         "default.handlebars->47->157",
@@ -52638,7 +52640,7 @@
       "zh-cht": "網路",
       "uk": "Мережа",
       "xloc": [
-        "default-mobile.handlebars->11->807",
+        "default-mobile.handlebars->11->809",
         "default.handlebars->47->1635",
         "default.handlebars->47->1650"
       ]
@@ -52729,7 +52731,7 @@
       "zh-cht": "新賬戶",
       "uk": "Новий Акаунт",
       "xloc": [
-        "default-mobile.handlebars->11->1017",
+        "default-mobile.handlebars->11->1019",
         "default.handlebars->47->3246"
       ]
     },
@@ -53097,9 +53099,9 @@
       "nl": "Nee",
       "uk": "Ні",
       "xloc": [
-        "default-mobile.handlebars->11->845",
-        "default-mobile.handlebars->11->848",
-        "default-mobile.handlebars->11->851",
+        "default-mobile.handlebars->11->847",
+        "default-mobile.handlebars->11->850",
+        "default-mobile.handlebars->11->853",
         "default.handlebars->47->1688",
         "default.handlebars->47->1691",
         "default.handlebars->47->1694"
@@ -53435,7 +53437,7 @@
       "zh-cht": "不能存取檔案",
       "uk": "Немає Доступу до Файлів",
       "xloc": [
-        "default-mobile.handlebars->11->974",
+        "default-mobile.handlebars->11->976",
         "default.handlebars->47->2346",
         "default.handlebars->47->3040"
       ]
@@ -53466,7 +53468,7 @@
       "zh-cht": "沒有檔案",
       "uk": "Немає Файлів",
       "xloc": [
-        "default-mobile.handlebars->11->997",
+        "default-mobile.handlebars->11->999",
         "default.handlebars->47->1125",
         "default.handlebars->47->1150",
         "default.handlebars->47->2387",
@@ -53529,8 +53531,8 @@
       "zh-cht": "沒有Intel&reg; AMT",
       "uk": "Немає Intel&reg; AMT",
       "xloc": [
-        "default-mobile.handlebars->11->975",
-        "default-mobile.handlebars->11->998",
+        "default-mobile.handlebars->11->1000",
+        "default-mobile.handlebars->11->977",
         "default.handlebars->47->2347",
         "default.handlebars->47->2388"
       ]
@@ -53906,9 +53908,9 @@
       "zh-cht": "沒有權利",
       "uk": "Немає Дозволів",
       "xloc": [
-        "default-mobile.handlebars->11->1005",
+        "default-mobile.handlebars->11->1007",
         "default-mobile.handlebars->11->347",
-        "default-mobile.handlebars->11->949",
+        "default-mobile.handlebars->11->951",
         "default.handlebars->47->1143",
         "default.handlebars->47->1168",
         "default.handlebars->47->2117",
@@ -53998,7 +54000,7 @@
       "zh-cht": "沒有終端",
       "uk": "Немає Терміналу",
       "xloc": [
-        "default-mobile.handlebars->11->996",
+        "default-mobile.handlebars->11->998",
         "default.handlebars->47->1124",
         "default.handlebars->47->1149",
         "default.handlebars->47->2386",
@@ -54031,7 +54033,7 @@
       "zh-cht": "不能訪問終端",
       "uk": "Немає Термінального Доступу",
       "xloc": [
-        "default-mobile.handlebars->11->973",
+        "default-mobile.handlebars->11->975",
         "default.handlebars->47->2345",
         "default.handlebars->47->3039"
       ]
@@ -54207,7 +54209,7 @@
       "zh-cht": "沒有代理設備通過代理中繼",
       "uk": "Немає агентських пристроїв для ретранслювання через агента",
       "xloc": [
-        "default-mobile.handlebars->11->932",
+        "default-mobile.handlebars->11->934",
         "default.handlebars->47->2094",
         "default.handlebars->47->2157"
       ]
@@ -54680,7 +54682,7 @@
       "zh-cht": "沒有此裝置的訊息。",
       "uk": "Немає інформації про цей пристрій.",
       "xloc": [
-        "default-mobile.handlebars->11->903",
+        "default-mobile.handlebars->11->905",
         "default.handlebars->47->1746"
       ]
     },
@@ -54973,7 +54975,7 @@
       "zh-cht": "沒有此用戶的電話號碼",
       "uk": "Немає номера телефону для цього користувача",
       "xloc": [
-        "default-mobile.handlebars->11->1048",
+        "default-mobile.handlebars->11->1050",
         "default.handlebars->47->3277"
       ]
     },
@@ -55061,7 +55063,7 @@
       "zh-cht": "沒有可用的中繼設備。",
       "uk": "Немає пристроїв ретрансляції.",
       "xloc": [
-        "default-mobile.handlebars->11->955",
+        "default-mobile.handlebars->11->957",
         "default.handlebars->47->2295"
       ]
     },
@@ -55201,7 +55203,7 @@
       "zh-cht": "沒有用戶管理權限",
       "uk": "Немає прав керування користувачами",
       "xloc": [
-        "default-mobile.handlebars->11->1046",
+        "default-mobile.handlebars->11->1048",
         "default.handlebars->47->3275"
       ]
     },
@@ -55386,7 +55388,7 @@
         "default-mobile.handlebars->11->532",
         "default-mobile.handlebars->11->660",
         "default-mobile.handlebars->11->708",
-        "default-mobile.handlebars->11->937",
+        "default-mobile.handlebars->11->939",
         "default.handlebars->47->1424",
         "default.handlebars->47->2151",
         "default.handlebars->47->2162",
@@ -55629,7 +55631,7 @@
       "uk": "Не Активовано (всередині)",
       "xloc": [
         "default-mobile.handlebars->11->504",
-        "default-mobile.handlebars->11->813",
+        "default-mobile.handlebars->11->815",
         "default.handlebars->47->907"
       ]
     },
@@ -55660,7 +55662,7 @@
       "uk": "Не активовано (Поперед)",
       "xloc": [
         "default-mobile.handlebars->11->503",
-        "default-mobile.handlebars->11->812",
+        "default-mobile.handlebars->11->814",
         "default.handlebars->47->906"
       ]
     },
@@ -55720,7 +55722,7 @@
       "zh-cht": "未知",
       "uk": "Невідомо",
       "xloc": [
-        "default-mobile.handlebars->11->823",
+        "default-mobile.handlebars->11->825",
         "default.handlebars->47->1666"
       ]
     },
@@ -55869,7 +55871,7 @@
       "xloc": [
         "default-mobile.handlebars->11->545",
         "default-mobile.handlebars->11->596",
-        "default-mobile.handlebars->11->943",
+        "default-mobile.handlebars->11->945",
         "default.handlebars->47->1009",
         "default.handlebars->47->1134",
         "default.handlebars->47->1159",
@@ -56422,7 +56424,7 @@
       "zh-cht": "發生在{0}",
       "uk": "Це сталося в {0}",
       "xloc": [
-        "default-mobile.handlebars->11->1014",
+        "default-mobile.handlebars->11->1016",
         "default.handlebars->47->3243"
       ]
     },
@@ -57245,7 +57247,7 @@
       "zh-cht": "操作系統",
       "uk": "Операційна система",
       "xloc": [
-        "default-mobile.handlebars->11->776",
+        "default-mobile.handlebars->11->778",
         "default.handlebars->47->1341",
         "default.handlebars->47->1609",
         "default.handlebars->47->3175",
@@ -57749,7 +57751,7 @@
       "zh-cht": "推",
       "uk": "НАТИСНІТЬ",
       "xloc": [
-        "default-mobile.handlebars->11->914",
+        "default-mobile.handlebars->11->916",
         "default.handlebars->47->1758"
       ]
     },
@@ -57868,9 +57870,9 @@
       "zh-cht": "零件號",
       "uk": "Номер деталі (P/N)",
       "xloc": [
-        "default-mobile.handlebars->11->857",
-        "default-mobile.handlebars->11->863",
-        "default-mobile.handlebars->11->869",
+        "default-mobile.handlebars->11->859",
+        "default-mobile.handlebars->11->865",
+        "default-mobile.handlebars->11->871",
         "default.handlebars->47->1700",
         "default.handlebars->47->1706",
         "default.handlebars->47->1712"
@@ -57984,7 +57986,7 @@
       "uk": "Часткові Дозволи",
       "xloc": [
         "default-mobile.handlebars->11->345",
-        "default-mobile.handlebars->11->947",
+        "default-mobile.handlebars->11->949",
         "default.handlebars->47->2115"
       ]
     },
@@ -58255,7 +58257,7 @@
       "zh-cht": "密碼已更改。",
       "uk": "Пароль змінено.",
       "xloc": [
-        "default-mobile.handlebars->11->1042",
+        "default-mobile.handlebars->11->1044",
         "default.handlebars->47->3271"
       ]
     },
@@ -58718,7 +58720,7 @@
       "zh-cht": "執行代理指令",
       "uk": "Виконати дію агента",
       "xloc": [
-        "default-mobile.handlebars->11->917",
+        "default-mobile.handlebars->11->919",
         "default.handlebars->47->1761"
       ]
     },
@@ -59252,7 +59254,7 @@
       "zh-cht": "沒有權限",
       "uk": "У дозволі відмовлено",
       "xloc": [
-        "default-mobile.handlebars->11->1023",
+        "default-mobile.handlebars->11->1025",
         "default.handlebars->47->3252"
       ]
     },
@@ -59282,7 +59284,7 @@
       "zh-cht": "權限",
       "uk": "Дозволи",
       "xloc": [
-        "default-mobile.handlebars->11->1008",
+        "default-mobile.handlebars->11->1010",
         "default.handlebars->47->2401",
         "default.handlebars->47->2708"
       ]
@@ -61311,7 +61313,7 @@
       "zh-cht": "配置狀態",
       "uk": "Стан Ініціалізації",
       "xloc": [
-        "default-mobile.handlebars->11->817",
+        "default-mobile.handlebars->11->819",
         "default.handlebars->47->1660"
       ]
     },
@@ -62561,7 +62563,7 @@
       "pl": "Hasło Odzyskiwania",
       "uk": "Відновлення Пароля",
       "xloc": [
-        "default-mobile.handlebars->11->906",
+        "default-mobile.handlebars->11->908",
         "default.handlebars->47->1749"
       ]
     },
@@ -62958,8 +62960,8 @@
       "zh-cht": "繼電器裝置",
       "uk": "Пристрій Ретрансляції",
       "xloc": [
-        "default-mobile.handlebars->11->940",
-        "default-mobile.handlebars->11->956",
+        "default-mobile.handlebars->11->942",
+        "default-mobile.handlebars->11->958",
         "default.handlebars->47->2100",
         "default.handlebars->47->2165",
         "default.handlebars->47->2296"
@@ -63522,7 +63524,7 @@
       "zh-cht": "遠程命令",
       "uk": "Віддалені Команди",
       "xloc": [
-        "default-mobile.handlebars->11->983",
+        "default-mobile.handlebars->11->985",
         "default.handlebars->47->2355"
       ]
     },
@@ -63554,8 +63556,8 @@
       "xloc": [
         "default-mobile.handlebars->11->550",
         "default-mobile.handlebars->11->551",
-        "default-mobile.handlebars->11->970",
-        "default-mobile.handlebars->11->990",
+        "default-mobile.handlebars->11->972",
+        "default-mobile.handlebars->11->992",
         "default.handlebars->47->1025",
         "default.handlebars->47->1026",
         "default.handlebars->47->2379"
@@ -64170,7 +64172,7 @@
       "zh-cht": "遠程網格用戶",
       "uk": "Віддалений Користувач Mesh",
       "xloc": [
-        "default-mobile.handlebars->11->1011"
+        "default-mobile.handlebars->11->1013"
       ]
     },
     {
@@ -64390,8 +64392,8 @@
       "zh-cht": "僅遠程查看",
       "uk": "Лише Віддалений Перегляд",
       "xloc": [
-        "default-mobile.handlebars->11->971",
-        "default-mobile.handlebars->11->995",
+        "default-mobile.handlebars->11->973",
+        "default-mobile.handlebars->11->997",
         "default.handlebars->47->2341",
         "default.handlebars->47->2384",
         "default.handlebars->47->3038"
@@ -64548,9 +64550,9 @@
       "pl": "Wyjmowane",
       "uk": "Змінний",
       "xloc": [
-        "default-mobile.handlebars->11->879",
-        "default-mobile.handlebars->11->891",
-        "default-mobile.handlebars->11->898",
+        "default-mobile.handlebars->11->881",
+        "default-mobile.handlebars->11->893",
+        "default-mobile.handlebars->11->900",
         "default.handlebars->47->1722",
         "default.handlebars->47->1734",
         "default.handlebars->47->1741"
@@ -66446,7 +66448,7 @@
       "zh-cht": "重置/關閉電源",
       "uk": "Перезапустити / Вимкнути",
       "xloc": [
-        "default-mobile.handlebars->11->984",
+        "default-mobile.handlebars->11->986",
         "default.handlebars->47->2356"
       ]
     },
@@ -66627,7 +66629,7 @@
       "zh-cht": "重置/關閉",
       "uk": "Перезапустити/Вимкнути",
       "xloc": [
-        "default-mobile.handlebars->11->1004",
+        "default-mobile.handlebars->11->1006",
         "default.handlebars->47->1139",
         "default.handlebars->47->1164",
         "default.handlebars->47->2394"
@@ -66676,7 +66678,7 @@
     {
       "en": "Restart agent service",
       "xloc": [
-        "default-mobile.handlebars->11->926",
+        "default-mobile.handlebars->11->928",
         "default.handlebars->47->1770"
       ]
     },
@@ -67911,7 +67913,7 @@
       "zh-cht": "短信錯誤",
       "uk": "Помилка SMS",
       "xloc": [
-        "default-mobile.handlebars->11->1050",
+        "default-mobile.handlebars->11->1052",
         "default.handlebars->47->3279"
       ]
     },
@@ -67941,7 +67943,7 @@
       "zh-cht": "短信錯誤：{0}",
       "uk": "Помилка SMS: {0}",
       "xloc": [
-        "default-mobile.handlebars->11->1051",
+        "default-mobile.handlebars->11->1053",
         "default.handlebars->47->3280"
       ]
     },
@@ -68000,7 +68002,7 @@
       "zh-cht": "短信網關未啟用",
       "uk": "Шлюз SMS вимкнено",
       "xloc": [
-        "default-mobile.handlebars->11->1045",
+        "default-mobile.handlebars->11->1047",
         "default.handlebars->47->3274"
       ]
     },
@@ -68130,7 +68132,7 @@
       "zh-cht": "短信成功發送。",
       "uk": "SMS успішно надіслано.",
       "xloc": [
-        "default-mobile.handlebars->11->1049"
+        "default-mobile.handlebars->11->1051"
       ]
     },
     {
@@ -69395,7 +69397,7 @@
       "zh-cht": "已使用TLS保安",
       "uk": "Захищено за допомогою TLS",
       "xloc": [
-        "default-mobile.handlebars->11->820",
+        "default-mobile.handlebars->11->822",
         "default.handlebars->47->1663"
       ]
     },
@@ -69426,7 +69428,7 @@
       "uk": "Безпека",
       "xloc": [
         "default-mobile.handlebars->11->617",
-        "default-mobile.handlebars->11->819",
+        "default-mobile.handlebars->11->821",
         "default.handlebars->47->1299",
         "default.handlebars->47->1662",
         "default.handlebars->47->2465",
@@ -69507,7 +69509,7 @@
       "zh-cht": "安全警告",
       "uk": "Попередження системи безпеки",
       "xloc": [
-        "default-mobile.handlebars->11->1019",
+        "default-mobile.handlebars->11->1021",
         "default.handlebars->47->3248"
       ]
     },
@@ -69983,7 +69985,7 @@
       "zh-cht": "僅自我事件",
       "uk": "Лише події",
       "xloc": [
-        "default-mobile.handlebars->11->1000",
+        "default-mobile.handlebars->11->1002",
         "default.handlebars->47->2390"
       ]
     },
@@ -70731,8 +70733,8 @@
       "zh-cht": "序列號",
       "uk": "Серійний номер",
       "xloc": [
-        "default-mobile.handlebars->11->829",
-        "default-mobile.handlebars->11->834",
+        "default-mobile.handlebars->11->831",
+        "default-mobile.handlebars->11->836",
         "default.handlebars->47->1672",
         "default.handlebars->47->1677"
       ]
@@ -70928,8 +70930,8 @@
       "zh-cht": "伺服器檔案",
       "uk": "Файли Сервера",
       "xloc": [
-        "default-mobile.handlebars->11->977",
-        "default-mobile.handlebars->11->992",
+        "default-mobile.handlebars->11->979",
+        "default-mobile.handlebars->11->994",
         "default.handlebars->47->1132",
         "default.handlebars->47->1157",
         "default.handlebars->47->2349",
@@ -70992,7 +70994,7 @@
       "zh-cht": "服務器限制",
       "uk": "Ліміт сервера",
       "xloc": [
-        "default-mobile.handlebars->11->1018",
+        "default-mobile.handlebars->11->1020",
         "default.handlebars->47->3247"
       ]
     },
@@ -73115,7 +73117,7 @@
       "zh-cht": "只顯示自己的事件",
       "uk": "Тільки Показати Свої Дії",
       "xloc": [
-        "default-mobile.handlebars->11->980",
+        "default-mobile.handlebars->11->982",
         "default.handlebars->47->2352"
       ]
     },
@@ -74502,7 +74504,7 @@
       "zh-cht": "軟斷開代理",
       "uk": "М'яке відключення агенту",
       "xloc": [
-        "default-mobile.handlebars->11->924",
+        "default-mobile.handlebars->11->926",
         "default.handlebars->47->1768"
       ]
     },
@@ -75506,7 +75508,7 @@
       "pl": "Wersja",
       "uk": "СпецВерсія",
       "xloc": [
-        "default-mobile.handlebars->11->840",
+        "default-mobile.handlebars->11->842",
         "default.handlebars->47->1683"
       ]
     },
@@ -76415,7 +76417,7 @@
       "zh-cht": "狀態",
       "uk": "Стан",
       "xloc": [
-        "default-mobile.handlebars->11->875",
+        "default-mobile.handlebars->11->877",
         "default.handlebars->47->1718",
         "default.handlebars->47->3050",
         "default.handlebars->47->3128",
@@ -76617,7 +76619,7 @@
       "zh-cht": "儲存",
       "uk": "Сховище",
       "xloc": [
-        "default-mobile.handlebars->11->876",
+        "default-mobile.handlebars->11->878",
         "default.handlebars->47->1719"
       ]
     },
@@ -76628,9 +76630,9 @@
       "pl": "Woluminy Pamięci",
       "uk": "Томи Сховища",
       "xloc": [
-        "default-mobile.handlebars->11->888",
-        "default-mobile.handlebars->11->895",
-        "default-mobile.handlebars->11->902",
+        "default-mobile.handlebars->11->890",
+        "default-mobile.handlebars->11->897",
+        "default-mobile.handlebars->11->904",
         "default.handlebars->47->1731",
         "default.handlebars->47->1738",
         "default.handlebars->47->1745"
@@ -77721,7 +77723,7 @@
       "zh-cht": "未設置TLS",
       "uk": "TLS не встановлено",
       "xloc": [
-        "default-mobile.handlebars->11->821",
+        "default-mobile.handlebars->11->823",
         "default.handlebars->47->1664"
       ]
     },
@@ -77761,7 +77763,7 @@
       "en": "TPM",
       "nl": "TPM",
       "xloc": [
-        "default-mobile.handlebars->11->852",
+        "default-mobile.handlebars->11->854",
         "default.handlebars->47->1695"
       ]
     },
@@ -78696,7 +78698,7 @@
       "zh-cht": "目前沒有任何通知",
       "uk": "Наразі немає сповіщень",
       "xloc": [
-        "default-mobile.handlebars->11->1013",
+        "default-mobile.handlebars->11->1015",
         "default.handlebars->47->3242"
       ]
     },
@@ -78726,7 +78728,7 @@
       "zh-cht": "自上次登錄以來，此帳戶有 {0} 次登錄嘗試失敗。",
       "uk": "Після останнього входу в акаунт кількість спроб невдалого входу дорівнює: {0}",
       "xloc": [
-        "default-mobile.handlebars->11->1034",
+        "default-mobile.handlebars->11->1036",
         "default.handlebars->47->3263"
       ]
     },
@@ -81370,7 +81372,7 @@
       "uk": "Тип",
       "xloc": [
         "default-mobile.handlebars->11->339",
-        "default-mobile.handlebars->11->938",
+        "default-mobile.handlebars->11->940",
         "default.handlebars->47->1210",
         "default.handlebars->47->1464",
         "default.handlebars->47->2097",
@@ -81793,7 +81795,7 @@
       "zh-cht": "此模式下無法添加用戶",
       "uk": "Неможливо додати користувача в цьому режимі",
       "xloc": [
-        "default-mobile.handlebars->11->1030",
+        "default-mobile.handlebars->11->1032",
         "default.handlebars->47->3259"
       ]
     },
@@ -82373,7 +82375,7 @@
       "uk": "Видалити",
       "xloc": [
         "agent-translations.json",
-        "default-mobile.handlebars->11->1002",
+        "default-mobile.handlebars->11->1004",
         "default.handlebars->47->1137",
         "default.handlebars->47->1162",
         "default.handlebars->47->2392"
@@ -82405,7 +82407,7 @@
       "zh-cht": "卸載代理",
       "uk": "Видалити Агента",
       "xloc": [
-        "default-mobile.handlebars->11->982",
+        "default-mobile.handlebars->11->984",
         "default.handlebars->47->1266",
         "default.handlebars->47->733"
       ]
@@ -82509,15 +82511,15 @@
         "default-mobile.handlebars->11->45",
         "default-mobile.handlebars->11->474",
         "default-mobile.handlebars->11->6",
-        "default-mobile.handlebars->11->809",
         "default-mobile.handlebars->11->811",
-        "default-mobile.handlebars->11->818",
-        "default-mobile.handlebars->11->882",
-        "default-mobile.handlebars->11->894",
-        "default-mobile.handlebars->11->901",
-        "default-mobile.handlebars->11->905",
+        "default-mobile.handlebars->11->813",
+        "default-mobile.handlebars->11->820",
+        "default-mobile.handlebars->11->884",
+        "default-mobile.handlebars->11->896",
+        "default-mobile.handlebars->11->903",
         "default-mobile.handlebars->11->907",
-        "default-mobile.handlebars->11->939",
+        "default-mobile.handlebars->11->909",
+        "default-mobile.handlebars->11->941",
         "default.handlebars->47->13",
         "default.handlebars->47->1652",
         "default.handlebars->47->1654",
@@ -82576,7 +82578,7 @@
       "zh-cht": "未知＃{0}",
       "uk": "Невідоме #{0}",
       "xloc": [
-        "default-mobile.handlebars->11->928",
+        "default-mobile.handlebars->11->930",
         "default.handlebars->47->2153"
       ]
     },
@@ -83259,7 +83261,7 @@
       "zh-cht": "上載mesh agent核心",
       "uk": "Завантажити ядро ​​Mesh Agent",
       "xloc": [
-        "default-mobile.handlebars->11->927",
+        "default-mobile.handlebars->11->929",
         "default.handlebars->47->1771"
       ]
     },
@@ -83289,7 +83291,7 @@
       "zh-cht": "上載核心檔案",
       "uk": "Передати файл ядра",
       "xloc": [
-        "default-mobile.handlebars->11->923",
+        "default-mobile.handlebars->11->925",
         "default.handlebars->47->1767"
       ]
     },
@@ -83319,7 +83321,7 @@
       "zh-cht": "上載默認伺服器核心",
       "uk": "Передати ядро ​​сервера за умовчанням",
       "xloc": [
-        "default-mobile.handlebars->11->919",
+        "default-mobile.handlebars->11->921",
         "default.handlebars->47->1763",
         "default.handlebars->47->745",
         "default.handlebars->47->788"
@@ -83438,7 +83440,7 @@
       "zh-cht": "上傳恢復核心",
       "uk": "Передати ядро для ​​відновлення",
       "xloc": [
-        "default-mobile.handlebars->11->921",
+        "default-mobile.handlebars->11->923",
         "default.handlebars->47->1765"
       ]
     },
@@ -83497,7 +83499,7 @@
       "zh-cht": "上傳小核心",
       "uk": "Передати спрощене ядро",
       "xloc": [
-        "default-mobile.handlebars->11->922",
+        "default-mobile.handlebars->11->924",
         "default.handlebars->47->1766"
       ]
     },
@@ -84165,7 +84167,7 @@
       "zh-cht": "用戶授權",
       "uk": "Авторизація користувача",
       "xloc": [
-        "default-mobile.handlebars->11->946",
+        "default-mobile.handlebars->11->948",
         "default.handlebars->47->1077",
         "default.handlebars->47->2223"
       ]
@@ -84322,7 +84324,7 @@
       "zh-cht": "用戶識別碼",
       "uk": "Номер користувача",
       "xloc": [
-        "default-mobile.handlebars->11->1007"
+        "default-mobile.handlebars->11->1009"
       ]
     },
     {
@@ -84499,7 +84501,7 @@
       "zh-cht": "用戶名",
       "uk": "Ім'я користувача",
       "xloc": [
-        "default-mobile.handlebars->11->1006",
+        "default-mobile.handlebars->11->1008",
         "default.handlebars->47->2399"
       ]
     },
@@ -84819,7 +84821,7 @@
       "zh-cht": "用戶已存在",
       "uk": "Користувач вже існує",
       "xloc": [
-        "default-mobile.handlebars->11->1029",
+        "default-mobile.handlebars->11->1031",
         "default.handlebars->47->3258"
       ]
     },
@@ -85134,7 +85136,7 @@
       "zh-cht": "未找到用戶 {0}。",
       "uk": "Користувача {0} не знайдено.",
       "xloc": [
-        "default-mobile.handlebars->11->1037",
+        "default-mobile.handlebars->11->1039",
         "default.handlebars->47->3266"
       ]
     },
@@ -85225,7 +85227,7 @@
       "xloc": [
         "default-mobile.handlebars->11->615",
         "default-mobile.handlebars->11->685",
-        "default-mobile.handlebars->11->942",
+        "default-mobile.handlebars->11->944",
         "default.handlebars->47->1297",
         "default.handlebars->47->1389",
         "default.handlebars->47->1500",
@@ -85510,7 +85512,7 @@
       "zh-cht": "未找到用戶 {0}。",
       "uk": "Користувачів {0} не знайдено.",
       "xloc": [
-        "default-mobile.handlebars->11->1038",
+        "default-mobile.handlebars->11->1040",
         "default.handlebars->47->3267"
       ]
     },
@@ -85687,7 +85689,7 @@
       "zh-cht": "驗證異常",
       "uk": "Валідний виняток",
       "xloc": [
-        "default-mobile.handlebars->11->1031",
+        "default-mobile.handlebars->11->1033",
         "default.handlebars->47->3260"
       ]
     },
@@ -85806,8 +85808,8 @@
       "zh-cht": "供應商",
       "uk": "Постачальник",
       "xloc": [
-        "default-mobile.handlebars->11->827",
-        "default-mobile.handlebars->11->832",
+        "default-mobile.handlebars->11->829",
+        "default-mobile.handlebars->11->834",
         "default.handlebars->47->1670",
         "default.handlebars->47->1675"
       ]
@@ -86090,9 +86092,9 @@
       "uk": "Версія",
       "xloc": [
         "default-mobile.handlebars->11->741",
-        "default-mobile.handlebars->11->808",
-        "default-mobile.handlebars->11->828",
-        "default-mobile.handlebars->11->835",
+        "default-mobile.handlebars->11->810",
+        "default-mobile.handlebars->11->830",
+        "default-mobile.handlebars->11->837",
         "default.handlebars->47->1600",
         "default.handlebars->47->1651",
         "default.handlebars->47->1671",
@@ -86880,8 +86882,8 @@
       "zh-cht": "喚醒裝置",
       "uk": "Пробудити Пристрої",
       "xloc": [
-        "default-mobile.handlebars->11->978",
-        "default-mobile.handlebars->11->993",
+        "default-mobile.handlebars->11->980",
+        "default-mobile.handlebars->11->995",
         "default.handlebars->47->2350",
         "default.handlebars->47->2382"
       ]
@@ -89201,9 +89203,9 @@
       "en": "Yes",
       "nl": "Ja",
       "xloc": [
-        "default-mobile.handlebars->11->844",
-        "default-mobile.handlebars->11->847",
-        "default-mobile.handlebars->11->850",
+        "default-mobile.handlebars->11->846",
+        "default-mobile.handlebars->11->849",
+        "default-mobile.handlebars->11->852",
         "default.handlebars->47->1687",
         "default.handlebars->47->1690",
         "default.handlebars->47->1693"
@@ -90861,7 +90863,7 @@
       "zh-cht": "console.txt",
       "uk": "console.txt",
       "xloc": [
-        "default-mobile.handlebars->11->916",
+        "default-mobile.handlebars->11->918",
         "default.handlebars->47->1760"
       ]
     },
@@ -93320,8 +93322,8 @@
       "zh-cht": "{0}",
       "uk": "{0}",
       "xloc": [
-        "default-mobile.handlebars->11->862",
-        "default-mobile.handlebars->11->868",
+        "default-mobile.handlebars->11->864",
+        "default-mobile.handlebars->11->870",
         "default.handlebars->47->1705",
         "default.handlebars->47->1711"
       ]
@@ -93598,8 +93600,8 @@
       "zh-cht": "{0} Mb",
       "uk": "{0} Мб",
       "xloc": [
-        "default-mobile.handlebars->11->856",
-        "default-mobile.handlebars->11->873",
+        "default-mobile.handlebars->11->858",
+        "default-mobile.handlebars->11->875",
         "default.handlebars->47->1699",
         "default.handlebars->47->1716",
         "default.handlebars->47->2479",
@@ -93632,7 +93634,7 @@
       "zh-cht": "{0} Mb，{1} Mhz",
       "uk": "{0} Мб, {1} МГц",
       "xloc": [
-        "default-mobile.handlebars->11->854",
+        "default-mobile.handlebars->11->856",
         "default.handlebars->47->1697"
       ]
     },
@@ -94994,8 +94996,8 @@
       "zh-cht": "{0}, {1}",
       "uk": "{0}, {1}",
       "xloc": [
-        "default-mobile.handlebars->11->860",
-        "default-mobile.handlebars->11->866",
+        "default-mobile.handlebars->11->862",
+        "default-mobile.handlebars->11->868",
         "default.handlebars->47->1703",
         "default.handlebars->47->1709"
       ]
