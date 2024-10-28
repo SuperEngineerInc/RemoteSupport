@@ -33670,10 +33670,7 @@
       "tr": "Aracı güncellemesi için",
       "zh-chs": "代理更新",
       "zh-cht": "對於代理更新",
-      "uk": "Для оновлення агента",
-      "xloc": [
-        "default.handlebars->47->784"
-      ]
+      "uk": "Для оновлення агента"
     },
     {
       "bs": "Prisilno ažuriranje agenta",
@@ -33701,7 +33698,8 @@
       "zh-cht": "強制代理更新",
       "uk": "Примусове оновити агента",
       "xloc": [
-        "default.handlebars->47->743"
+        "default.handlebars->47->743",
+        "default.handlebars->47->784"
       ]
     },
     {
