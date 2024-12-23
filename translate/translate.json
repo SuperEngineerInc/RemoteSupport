@@ -91387,11 +91387,7 @@
       ]
     },
     {
-      "en": "When enabled, on each login, you will be given the option to login using Duo for added security.",
-      "xloc": [
-        "default.handlebars->47->1818",
-        "default3.handlebars->35->1667"
-      ]
+      "en": "When enabled, on each login, you will be given the option to login using Duo for added security."
     },
     {
       "bs": "Kada je omogućeno, pri svakom prijavljivanju, imat ćete mogućnost da dobijete token za prijavu na svoj račun e-pošte radi dodatne sigurnosti.",
@@ -91422,6 +91418,13 @@
         "default-mobile.handlebars->11->105",
         "default.handlebars->47->1815",
         "default3.handlebars->35->1665"
+      ]
+    },
+    {
+      "en": "When enabled, on each login, you will be given the option to use Duo for added security.",
+      "xloc": [
+        "default.handlebars->47->1818",
+        "default3.handlebars->35->1667"
       ]
     },
     {
