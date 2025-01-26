@@ -2025,9 +2025,6 @@
       ]
     },
     {
-      "en": "--}}"
-    },
-    {
       "cs": ".",
       "da": ".",
       "de": ".",
@@ -10239,6 +10236,7 @@
     },
     {
       "en": "All Themes",
+      "nl": "Alle thema's",
       "xloc": [
         "default3.handlebars->35->2092"
       ]
@@ -10743,6 +10741,7 @@
     },
     {
       "en": "Amazon App Store",
+      "nL": "Amazon App Store",
       "xloc": [
         "default.handlebars->47->646",
         "default3.handlebars->35->643"
@@ -15633,6 +15632,7 @@
     },
     {
       "en": "Cerulean",
+      "nl": "Hemelsblauw",
       "xloc": [
         "default3.handlebars->35->2068"
       ]
@@ -18558,6 +18558,7 @@
     },
     {
       "en": "Confirm Password",
+      "nl": "Bevestig wachtwoord",
       "xloc": [
         "default3.handlebars->35->2799"
       ]
@@ -18772,6 +18773,7 @@
     },
     {
       "en": "Confirm disabling 2FA Duo login security.",
+      "nl": "Bevestig het uitschakelen van 2FA Duo inlogbeveiliging.",
       "xloc": [
         "default.handlebars->47->1821",
         "default3.handlebars->35->1802"
@@ -18779,6 +18781,7 @@
     },
     {
       "en": "Confirm enabling of Duo 2FA login security. Once enabled you will be given the option to use Duo at login for added security. Click ok to go thru the steps to enable Duo.",
+      "nl": "Bevestig het inschakelen van Duo 2FA inlogbeveiliging. Eenmaal ingeschakeld, krijgt u de mogelijkheid om Duo te gebruiken bij het inloggen voor extra veiligheid. Klik op OK om de stappen te doorlopen om Duo in te schakelen.",
       "xloc": [
         "default.handlebars->47->1819",
         "default3.handlebars->35->1800"
@@ -21335,6 +21338,7 @@
     },
     {
       "en": "Cosmo",
+      "nl": "Cosmo",
       "xloc": [
         "default3.handlebars->35->2069"
       ]
@@ -22546,6 +22550,7 @@
     },
     {
       "en": "Cyborg",
+      "nl": "Cyborg",
       "xloc": [
         "default3.handlebars->35->2070"
       ]
@@ -22719,6 +22724,7 @@
     },
     {
       "en": "Darkly",
+      "nl": "Donker",
       "xloc": [
         "default3.handlebars->35->2071"
       ]
@@ -26944,6 +26950,7 @@
     },
     {
       "en": "Disabled Duo two-factor authentication",
+      "nl": "Duo twee factorauthenticatie uitgeschakeld",
       "xloc": [
         "default.handlebars->47->2682",
         "default3.handlebars->35->2678"
@@ -28808,6 +28815,7 @@
     },
     {
       "en": "Duo",
+      "nl": "Duo",
       "xloc": [
         "default.handlebars->47->2987",
         "default3.handlebars->35->2980",
@@ -28817,6 +28825,7 @@
     },
     {
       "en": "Duo Authentication",
+      "nl": "Duo authenticatie",
       "xloc": [
         "default.handlebars->47->1818",
         "default.handlebars->47->1820",
@@ -29893,6 +29902,7 @@
     },
     {
       "en": "Edit Tags",
+      "nl": "Bewerk Tags",
       "xloc": [
         "default3.handlebars->35->1355"
       ]
@@ -31205,6 +31215,7 @@
     },
     {
       "en": "Enabled Duo two-factor authentication",
+      "nl": "Duo twee factorauthenticatie ingeschakeld",
       "xloc": [
         "default.handlebars->47->2681",
         "default3.handlebars->35->2677"
@@ -34489,6 +34500,7 @@
     },
     {
       "en": "Firebase now requires a service account JSON file, Firebase disabled.",
+      "nl": "Firebase vereist nu een JSON bestand voor een serviceaccount, Firebase is uitgeschakeld.",
       "xloc": [
         "default.handlebars->47->111",
         "default3.handlebars->35->111"
@@ -34669,6 +34681,7 @@
     },
     {
       "en": "Flatly",
+      "nl": "Plat",
       "xloc": [
         "default3.handlebars->35->2072"
       ]
@@ -44741,6 +44754,7 @@
     },
     {
       "en": "Journal",
+      "nl": "Logging",
       "xloc": [
         "default3.handlebars->35->2073"
       ]
@@ -94189,6 +94203,7 @@
     },
     {
       "en": "agentlog",
+      "nl": "agentlog",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
         "default.handlebars->container->column_l->p3->3->1->0->5->p3filterevents",
@@ -94387,6 +94402,7 @@
     },
     {
       "en": "batchupload",
+      "nL": "batch upload",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
         "default.handlebars->container->column_l->p3->3->1->0->5->p3filterevents",
@@ -94514,6 +94530,7 @@
     },
     {
       "en": "changenode",
+      "nl": "wissel node",
       "xloc": [
         "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
         "default.handlebars->container->column_l->p3->3->1->0->5->p3filterevents",
@@ -99233,10 +99250,8 @@
       ]
     },
     {
-      "en": "{{!--"
-    },
-    {
       "en": "{{!--  --}}\n                        \n                        {{!--  --}}",
+      "nl": "{{!--  --}}\n                        \n                        {{!--  --}}",
       "xloc": [
         "default3.handlebars->container->column_l->p31",
         "default3.handlebars->container->column_l->p60"
