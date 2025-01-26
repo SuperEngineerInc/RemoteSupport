@@ -1,39 +1,6 @@
 {
   "strings": [
     {
-      "cs": "",
-      "da": "",
-      "de": "",
-      "en": "",
-      "es": " ",
-      "fi": "",
-      "fr": "",
-      "hi": "",
-      "it": "",
-      "ja": "",
-      "ko": "",
-      "nl": "",
-      "pt": "",
-      "ru": "",
-      "sv": "",
-      "tr": "",
-      "zh-chs": "",
-      "zh-cht": "",
-      "uk": "",
-      "xloc": [
-        "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
-        "default.handlebars->container->column_l->p3->3->1->0->5->p3filterevents",
-        "default.handlebars->container->column_l->p3->3->1->0->5->p3limitdropdown",
-        "default.handlebars->container->column_l->p31->3->1->0->5->p31filterevents",
-        "default.handlebars->container->column_l->p31->3->1->0->5->p31limitdropdown",
-        "default3.handlebars->container->column_l->p16->3->1->0->1->1->p16filterevents",
-        "default3.handlebars->container->column_l->p3->3->1->0->1->1->p3filterevents",
-        "default3.handlebars->container->column_l->p3->3->1->0->1->1->p3limitdropdown",
-        "default3.handlebars->container->column_l->p31->3->1->0->3->1->p31filterevents",
-        "default3.handlebars->container->column_l->p31->3->1->0->3->1->p31limitdropdown"
-      ]
-    },
-    {
       "ca": " (",
       "en": " (",
       "nl": " (",
@@ -3217,9 +3184,7 @@
       "zh-chs": "1024x768",
       "zh-cht": "1024x768",
       "xloc": [
-        "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize",
         "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize->9",
-        "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize",
         "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize->9"
       ]
     },
@@ -3365,9 +3330,7 @@
       "zh-chs": "1280x800",
       "zh-cht": "1280x800",
       "xloc": [
-        "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize",
         "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize->11",
-        "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize",
         "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize->11"
       ]
     },
@@ -3396,9 +3359,7 @@
       "zh-chs": "1440x900",
       "zh-cht": "1440x900",
       "xloc": [
-        "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize",
         "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize->13",
-        "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize",
         "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize->13"
       ]
     },
@@ -3491,9 +3452,7 @@
       "zh-chs": "1600x900",
       "zh-cht": "1600x900",
       "xloc": [
-        "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize",
         "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize->15",
-        "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize",
         "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize->15"
       ]
     },
@@ -3522,9 +3481,7 @@
       "zh-chs": "1680x1050",
       "zh-cht": "1680x1050",
       "xloc": [
-        "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize",
         "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize->17",
-        "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize",
         "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize->17"
       ]
     },
@@ -3553,9 +3510,7 @@
       "zh-chs": "1920x1080",
       "zh-cht": "1920x1080",
       "xloc": [
-        "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize",
         "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize->19",
-        "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize",
         "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize->19"
       ]
     },
@@ -4907,9 +4862,7 @@
       "zh-chs": "640x480",
       "zh-cht": "640x480",
       "xloc": [
-        "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize",
         "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize->7",
-        "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize",
         "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize->7"
       ]
     },
@@ -94202,18 +94155,6 @@
       ]
     },
     {
-      "en": "agentlog",
-      "nl": "agentlog",
-      "xloc": [
-        "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
-        "default.handlebars->container->column_l->p3->3->1->0->5->p3filterevents",
-        "default.handlebars->container->column_l->p31->3->1->0->5->p31filterevents",
-        "default3.handlebars->container->column_l->p16->3->1->0->1->1->p16filterevents",
-        "default3.handlebars->container->column_l->p3->3->1->0->1->1->p3filterevents",
-        "default3.handlebars->container->column_l->p31->3->1->0->3->1->p31filterevents"
-      ]
-    },
-    {
       "bs": "amt:",
       "ca": "amt:",
       "cs": "amt:",
@@ -94401,48 +94342,6 @@
       ]
     },
     {
-      "en": "batchupload",
-      "nL": "batch upload",
-      "xloc": [
-        "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
-        "default.handlebars->container->column_l->p3->3->1->0->5->p3filterevents",
-        "default.handlebars->container->column_l->p31->3->1->0->5->p31filterevents",
-        "default3.handlebars->container->column_l->p16->3->1->0->1->1->p16filterevents",
-        "default3.handlebars->container->column_l->p3->3->1->0->1->1->p3filterevents",
-        "default3.handlebars->container->column_l->p31->3->1->0->3->1->p31filterevents"
-      ]
-    },
-    {
-      "bs": "browser",
-      "ca": "browser",
-      "cs": "browser",
-      "da": "browser",
-      "de": "browser",
-      "en": "browser",
-      "es": "browser",
-      "fi": "browser",
-      "fr": "browser",
-      "hi": "browser",
-      "hu": "browser",
-      "it": "browser",
-      "ja": "browser",
-      "ko": "browser",
-      "nl": "browser",
-      "pl": "browser",
-      "pt": "browser",
-      "pt-br": "browser",
-      "ru": "browser",
-      "sv": "browser",
-      "tr": "browser",
-      "zh-chs": "browser",
-      "zh-cht": "browser",
-      "uk": "browser",
-      "xloc": [
-        "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize",
-        "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize"
-      ]
-    },
-    {
       "bs": "bajtova",
       "ca": "bytes",
       "cs": "bajtů",
@@ -94497,48 +94396,6 @@
       "zh-chs": "取消帮助",
       "zh-cht": "取消幫助",
       "uk": "скасуватидопомогу"
-    },
-    {
-      "bs": "canvas",
-      "ca": "canvas",
-      "cs": "canvas",
-      "da": "canvas",
-      "de": "canvas",
-      "en": "canvas",
-      "es": "canvas",
-      "fi": "canvas",
-      "fr": "canvas",
-      "hi": "canvas",
-      "hu": "canvas",
-      "it": "canvas",
-      "ja": "canvas",
-      "ko": "canvas",
-      "nl": "canvas",
-      "pl": "canvas",
-      "pt": "canvas",
-      "pt-br": "canvas",
-      "ru": "canvas",
-      "sv": "canvas",
-      "tr": "canvas",
-      "zh-chs": "canvas",
-      "zh-cht": "canvas",
-      "uk": "canvas",
-      "xloc": [
-        "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize",
-        "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize"
-      ]
-    },
-    {
-      "en": "changenode",
-      "nl": "wissel node",
-      "xloc": [
-        "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
-        "default.handlebars->container->column_l->p3->3->1->0->5->p3filterevents",
-        "default.handlebars->container->column_l->p31->3->1->0->5->p31filterevents",
-        "default3.handlebars->container->column_l->p16->3->1->0->1->1->p16filterevents",
-        "default3.handlebars->container->column_l->p3->3->1->0->1->1->p3filterevents",
-        "default3.handlebars->container->column_l->p31->3->1->0->3->1->p31filterevents"
-      ]
     },
     {
       "bs": "hrom",
@@ -96030,17 +95887,6 @@
       ]
     },
     {
-      "en": "manual",
-      "xloc": [
-        "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
-        "default.handlebars->container->column_l->p3->3->1->0->5->p3filterevents",
-        "default.handlebars->container->column_l->p31->3->1->0->5->p31filterevents",
-        "default3.handlebars->container->column_l->p16->3->1->0->1->1->p16filterevents",
-        "default3.handlebars->container->column_l->p3->3->1->0->1->1->p3filterevents",
-        "default3.handlebars->container->column_l->p31->3->1->0->3->1->p31filterevents"
-      ]
-    },
-    {
       "bs": "meshagent",
       "ca": "agent de malla",
       "cs": "MeshAgenta",
@@ -96433,39 +96279,6 @@
       ]
     },
     {
-      "en": "relaylog",
-      "xloc": [
-        "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
-        "default.handlebars->container->column_l->p3->3->1->0->5->p3filterevents",
-        "default.handlebars->container->column_l->p31->3->1->0->5->p31filterevents",
-        "default3.handlebars->container->column_l->p16->3->1->0->1->1->p16filterevents",
-        "default3.handlebars->container->column_l->p3->3->1->0->1->1->p3filterevents",
-        "default3.handlebars->container->column_l->p31->3->1->0->3->1->p31filterevents"
-      ]
-    },
-    {
-      "en": "removenode",
-      "xloc": [
-        "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
-        "default.handlebars->container->column_l->p3->3->1->0->5->p3filterevents",
-        "default.handlebars->container->column_l->p31->3->1->0->5->p31filterevents",
-        "default3.handlebars->container->column_l->p16->3->1->0->1->1->p16filterevents",
-        "default3.handlebars->container->column_l->p3->3->1->0->1->1->p3filterevents",
-        "default3.handlebars->container->column_l->p31->3->1->0->3->1->p31filterevents"
-      ]
-    },
-    {
-      "en": "runcommands",
-      "xloc": [
-        "default.handlebars->container->column_l->p16->3->1->0->5->p16filterevents",
-        "default.handlebars->container->column_l->p3->3->1->0->5->p3filterevents",
-        "default.handlebars->container->column_l->p31->3->1->0->5->p31filterevents",
-        "default3.handlebars->container->column_l->p16->3->1->0->1->1->p16filterevents",
-        "default3.handlebars->container->column_l->p3->3->1->0->1->1->p3filterevents",
-        "default3.handlebars->container->column_l->p31->3->1->0->3->1->p31filterevents"
-      ]
-    },
-    {
       "bs": "safari",
       "ca": "safari",
       "cs": "safari",
@@ -96493,36 +96306,6 @@
       "xloc": [
         "player.handlebars->3->13",
         "player.handlebars->3->14"
-      ]
-    },
-    {
-      "bs": "screen",
-      "ca": "screen",
-      "cs": "screen",
-      "da": "screen",
-      "de": "screen",
-      "en": "screen",
-      "es": "screen",
-      "fi": "screen",
-      "fr": "screen",
-      "hi": "screen",
-      "hu": "screen",
-      "it": "screen",
-      "ja": "screen",
-      "ko": "screen",
-      "nl": "screen",
-      "pl": "screen",
-      "pt": "screen",
-      "pt-br": "screen",
-      "ru": "screen",
-      "sv": "screen",
-      "tr": "screen",
-      "zh-chs": "screen",
-      "zh-cht": "screen",
-      "uk": "screen",
-      "xloc": [
-        "default.handlebars->container->dialog->dialogBody->dialog7->d7rdpkvm->3->d7rdpsize",
-        "default3.handlebars->container->xxAddAgentModal->xxAddAgentModalConf->1->xxAddAgentBody->dialog7->d7rdpkvm->3->d7rdpsize"
       ]
     },
     {
