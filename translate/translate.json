@@ -971,30 +971,30 @@
       ]
     },
     {
-      "bs": "* 8 znakova, 1 gornji, 1 donji, 1 numerički, 1 ne-alfa numerički.",
-      "ca": "* 8 caràcters, 1 superior, 1 inferior, 1 numèric, 1 no alfanumèric.",
-      "cs": "* 8 znaků, 1 velké písmeno, 1 malé písmeno, 1 číslo, 1 znak jiný než alfanumerický.",
-      "da": "* 8 tegn, 1 STORT, 1 lille, 1 numerisk, 1 ikke-alfanumerisk.",
-      "de": "* 8 Zeichen, 1 großes, 1 kleines, 1 numerisches, 1 nicht alphanumerisches Zeichen.",
-      "en": "* 8 characters, 1 upper, 1 lower, 1 numeric, 1 non-alpha numeric.",
-      "es": "* 8 caracteres, 1 superior, 1 inferior, 1 numérico, 1 no alfanumérico.",
-      "fi": "* 8 merkkiä, 1 ylempi, 1 alempi, 1 numeerinen, 1 ei-aakkosnumeerinen.",
-      "fr": "* 8 caractères, 1 majuscule, 1 minuscule, 1 numérique, 1 non alphanumérique.",
-      "hi": "* 8 अक्षर, 1 ऊपरी, 1 निचला, 1 संख्यात्मक, 1 गैर-अल्फा संख्यात्मक।",
-      "hu": "* 8 karakter, 1 nagybetű, 1 kisbetű , 1 szám, 1 speciális karakter.",
-      "it": "* 8 caratteri, 1 maiuscolo, 1 minuscolo, 1 numerico, 1 non alfanumerico.",
-      "ja": "* 8文字、上1つ、下1つ、数字1つ、英数字以外の数字1つ。",
-      "ko": "* 8 자, 대문자 1 개, 하위 1 개, 숫자 1 개, 알파벳이 아닌 숫자 1 개.",
-      "nl": "* 8 karakters, 1 hoofdletter, 1 normale letter, 1 nummeriek, 1 niet alfanumeriek.",
-      "pl": "* 8 znaków, 1 górny, 1 dolny, 1 numeryczny, 1 nie-alfa numeryczny.",
-      "pt": "* 8 caracteres, 1 superior, 1 inferior, 1 numérico, 1 não alfanumérico.",
-      "pt-br": "* 8 caracteres, 1 maiúsculas, 1 minúscula, 1 numérico, 1 não alfanumérico.",
-      "ru": "* 8 символов, 1 верхний, 1 нижний, 1 числовой, 1 не буквенно-цифровой.",
-      "sv": "* 8 tecken, 1 övre, 1 nedre, 1 numerisk, 1 icke-alfanumerisk.",
-      "tr": "* 8 karakter, 1 büyük, 1 küçük, 1 sayısal, 1 işaret.",
-      "zh-chs": "* 8个字符，1个大写，1个小写，1个数字，1个非字母数字。",
-      "zh-cht": "* 8個字符，1個大寫，1個小寫，1個數字，1個非字母數字。",
-      "uk": "* 8 символів, 1 велика літера, 1 маленька літера, 1 цифра, 1 спеціальний знак.",
+      "bs": "* 8-16 znakova, 1 gornji, 1 donji, 1 numerički, 1 ne-alfa numerički.",
+      "ca": "* 8-16 caràcters, 1 superior, 1 inferior, 1 numèric, 1 no alfanumèric.",
+      "cs": "* 8-16 znaků, 1 velké písmeno, 1 malé písmeno, 1 číslo, 1 znak jiný než alfanumerický.",
+      "da": "* 8-16 tegn, 1 STORT, 1 lille, 1 numerisk, 1 ikke-alfanumerisk.",
+      "de": "* 8-16 Zeichen, 1 großes, 1 kleines, 1 numerisches, 1 nicht alphanumerisches Zeichen.",
+      "en": "* 8-16 characters, 1 upper, 1 lower, 1 numeric, 1 non-alpha numeric.",
+      "es": "* 8-16 caracteres, 1 superior, 1 inferior, 1 numérico, 1 no alfanumérico.",
+      "fi": "* 8-16 merkkiä, 1 ylempi, 1 alempi, 1 numeerinen, 1 ei-aakkosnumeerinen.",
+      "fr": "* 8-16 caractères, 1 majuscule, 1 minuscule, 1 numérique, 1 non alphanumérique.",
+      "hi": "* 8-16 अक्षर, 1 ऊपरी, 1 निचला, 1 संख्यात्मक, 1 गैर-अल्फा संख्यात्मक।",
+      "hu": "* 8-16 karakter, 1 nagybetű, 1 kisbetű , 1 szám, 1 speciális karakter.",
+      "it": "* 8-16 caratteri, 1 maiuscolo, 1 minuscolo, 1 numerico, 1 non alfanumerico.",
+      "ja": "* 8-16文字、上1つ、下1つ、数字1つ、英数字以外の数字1つ。",
+      "ko": "* 8-16 자, 대문자 1 개, 하위 1 개, 숫자 1 개, 알파벳이 아닌 숫자 1 개.",
+      "nl": "* 8-16 karakters, 1 hoofdletter, 1 normale letter, 1 nummeriek, 1 niet alfanumeriek.",
+      "pl": "* 8-16 znaków, 1 górny, 1 dolny, 1 numeryczny, 1 nie-alfa numeryczny.",
+      "pt": "* 8-16 caracteres, 1 superior, 1 inferior, 1 numérico, 1 não alfanumérico.",
+      "pt-br": "* 8-16 caracteres, 1 maiúsculas, 1 minúscula, 1 numérico, 1 não alfanumérico.",
+      "ru": "* 8-16 символов, 1 верхний, 1 нижний, 1 числовой, 1 не буквенно-цифровой.",
+      "sv": "* 8-16 tecken, 1 övre, 1 nedre, 1 numerisk, 1 icke-alfanumerisk.",
+      "tr": "* 8-16 karakter, 1 büyük, 1 küçük, 1 sayısal, 1 işaret.",
+      "zh-chs": "* 8-16个字符，1个大写，1个小写，1个数字，1个非字母数字。",
+      "zh-cht": "* 8-16個字符，1個大寫，1個小寫，1個數字，1個非字母數字。",
+      "uk": "* 8-16 символів, 1 велика літера, 1 маленька літера, 1 цифра, 1 спеціальний знак.",
       "xloc": [
         "default.handlebars->47->2295",
         "default.handlebars->47->531",
@@ -5807,7 +5807,7 @@
       "zh-cht": "訪問被拒絕。",
       "uk": "Доступ Забраковано.",
       "xloc": [
-        "login2.handlebars->7->230"
+        "login2.handlebars->7->231"
       ]
     },
     {
@@ -20227,7 +20227,7 @@
         "default.handlebars->47->1529",
         "default3.handlebars->35->1497",
         "default3.handlebars->35->1514",
-        "login2.handlebars->7->231"
+        "login2.handlebars->7->232"
       ]
     },
     {
@@ -30261,8 +30261,8 @@
         "login.handlebars->5->50",
         "login.handlebars->container->column_l->centralTable->1->0->logincell->resettokenpanel->1->5->1->2->1->3",
         "login.handlebars->container->column_l->centralTable->1->0->logincell->tokenpanel->1->7->1->4->1->3",
-        "login2.handlebars->7->225",
-        "login2.handlebars->7->254",
+        "login2.handlebars->7->226",
+        "login2.handlebars->7->255",
         "login2.handlebars->centralTable->1->0->logincell->resetpanel->resetpanelform->7->1->0->1",
         "login2.handlebars->centralTable->1->0->logincell->resetpanel->resetpanelform->7->1->0->1",
         "login2.handlebars->centralTable->1->0->logincell->resettokenpanel->resettokenpanelform->5->1->2farow2->1->3",
@@ -30376,7 +30376,7 @@
       "xloc": [
         "login-mobile.handlebars->5->46",
         "login.handlebars->5->51",
-        "login2.handlebars->7->255"
+        "login2.handlebars->7->256"
       ]
     },
     {
@@ -33522,7 +33522,7 @@
       "zh-cht": "發送請求失敗。",
       "uk": "Помилка надсилання запиту.",
       "xloc": [
-        "login2.handlebars->7->228"
+        "login2.handlebars->7->229"
       ]
     },
     {
@@ -35113,7 +35113,7 @@
       "xloc": [
         "login-mobile.handlebars->5->25",
         "login.handlebars->5->27",
-        "login2.handlebars->7->226"
+        "login2.handlebars->7->227"
       ]
     },
     {
@@ -36901,8 +36901,8 @@
         "login-mobile.handlebars->5->36",
         "login.handlebars->5->36",
         "login.handlebars->5->40",
-        "login2.handlebars->7->240",
-        "login2.handlebars->7->244"
+        "login2.handlebars->7->241",
+        "login2.handlebars->7->245"
       ]
     },
     {
@@ -51273,7 +51273,7 @@
       "xloc": [
         "login-mobile.handlebars->5->40",
         "login.handlebars->5->44",
-        "login2.handlebars->7->248"
+        "login2.handlebars->7->249"
       ]
     },
     {
@@ -53201,7 +53201,7 @@
       "xloc": [
         "login-mobile.handlebars->5->39",
         "login.handlebars->5->43",
-        "login2.handlebars->7->247"
+        "login2.handlebars->7->248"
       ]
     },
     {
@@ -60541,7 +60541,7 @@
       "xloc": [
         "login-mobile.handlebars->5->30",
         "login.handlebars->5->34",
-        "login2.handlebars->7->238",
+        "login2.handlebars->7->239",
         "login2.handlebars->centralTable->1->0->logincell->loginpanel->loginpanelform->loginuserpassdiv->1->1->4->1"
       ]
     },
@@ -60609,9 +60609,9 @@
         "login.handlebars->5->38",
         "login.handlebars->5->42",
         "login.handlebars->5->49",
-        "login2.handlebars->7->242",
-        "login2.handlebars->7->246",
-        "login2.handlebars->7->253"
+        "login2.handlebars->7->243",
+        "login2.handlebars->7->247",
+        "login2.handlebars->7->254"
       ]
     },
     {
@@ -65934,8 +65934,8 @@
       "xloc": [
         "login-mobile.handlebars->5->23",
         "login.handlebars->5->25",
-        "login2.handlebars->7->223",
-        "login2.handlebars->7->224"
+        "login2.handlebars->7->224",
+        "login2.handlebars->7->225"
       ]
     },
     {
@@ -68800,7 +68800,7 @@
       "zh-cht": "請求已接受。",
       "uk": "Запит Прийнято.",
       "xloc": [
-        "login2.handlebars->7->229"
+        "login2.handlebars->7->230"
       ]
     },
     {
@@ -68881,7 +68881,7 @@
       "zh-cht": "請求已發送，{0}。",
       "uk": "Запит надіслано, {0}.",
       "xloc": [
-        "login2.handlebars->7->227"
+        "login2.handlebars->7->228"
       ]
     },
     {
@@ -72212,9 +72212,9 @@
         "login.handlebars->5->28",
         "login.handlebars->5->30",
         "login.handlebars->5->32",
-        "login2.handlebars->7->232",
-        "login2.handlebars->7->234",
-        "login2.handlebars->7->236"
+        "login2.handlebars->7->233",
+        "login2.handlebars->7->235",
+        "login2.handlebars->7->237"
       ]
     },
     {
@@ -73348,7 +73348,7 @@
       "uk": "Надіслати токен у месенджер?",
       "xloc": [
         "login.handlebars->5->33",
-        "login2.handlebars->7->237"
+        "login2.handlebars->7->238"
       ]
     },
     {
@@ -73436,7 +73436,7 @@
       "uk": "Надіслати токен на зареєстровану е-пошту?",
       "xloc": [
         "login.handlebars->5->29",
-        "login2.handlebars->7->233"
+        "login2.handlebars->7->234"
       ]
     },
     {
@@ -73466,7 +73466,7 @@
       "uk": "Надіслати токен на зареєстрований номер телефону?",
       "xloc": [
         "login.handlebars->5->31",
-        "login2.handlebars->7->235"
+        "login2.handlebars->7->236"
       ]
     },
     {
@@ -79960,8 +79960,8 @@
         "login-mobile.handlebars->5->35",
         "login.handlebars->5->35",
         "login.handlebars->5->39",
-        "login2.handlebars->7->239",
-        "login2.handlebars->7->243"
+        "login2.handlebars->7->240",
+        "login2.handlebars->7->244"
       ]
     },
     {
@@ -87263,6 +87263,12 @@
       "uk": "Використовувати альтернативний порт..."
     },
     {
+      "en": "Use Browser Language",
+      "xloc": [
+        "login2.handlebars->7->223"
+      ]
+    },
+    {
       "bs": "Koristite mapu udaljene tastature",
       "ca": "Utilitzeu el mapa de teclat remot",
       "cs": "Použijte Mapu vzdálené klávesnice",
@@ -90695,8 +90701,8 @@
         "login-mobile.handlebars->5->37",
         "login.handlebars->5->37",
         "login.handlebars->5->41",
-        "login2.handlebars->7->241",
-        "login2.handlebars->7->245"
+        "login2.handlebars->7->242",
+        "login2.handlebars->7->246"
       ]
     },
     {
@@ -97775,7 +97781,7 @@
       "xloc": [
         "login-mobile.handlebars->5->42",
         "login.handlebars->5->46",
-        "login2.handlebars->7->250"
+        "login2.handlebars->7->251"
       ]
     },
     {
@@ -98012,7 +98018,7 @@
       "xloc": [
         "login-mobile.handlebars->5->44",
         "login.handlebars->5->48",
-        "login2.handlebars->7->252"
+        "login2.handlebars->7->253"
       ]
     },
     {
@@ -98043,7 +98049,7 @@
       "xloc": [
         "login-mobile.handlebars->5->43",
         "login.handlebars->5->47",
-        "login2.handlebars->7->251"
+        "login2.handlebars->7->252"
       ]
     },
     {
@@ -98641,7 +98647,7 @@
       "xloc": [
         "login-mobile.handlebars->5->41",
         "login.handlebars->5->45",
-        "login2.handlebars->7->249"
+        "login2.handlebars->7->250"
       ]
     },
     {
