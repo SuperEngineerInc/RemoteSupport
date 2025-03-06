@@ -12135,14 +12135,17 @@
       ]
     },
     {
+      "en": "Are you sure you want to open this file/folder on the remote devices desktop ?",
+      "xloc": [
+        "default.handlebars->47->1548"
+      ]
+    },
+    {
       "ca": "Esteu segur que voleu obrir aquest fitxer/carpeta a l'escriptori dels dispositius remots?",
       "de": "Sind Sie sicher, dass Sie diese Datei/Ordner auf dem Desktop des Remote-Geräts öffnen möchten?",
       "en": "Are you sure you want to open this file/folder on the remote devices desktop?",
       "nl": "Weet u zeker dat u dit bestand/ deze map op het bureaublad van het externe apparaat wilt openen?",
-      "uk": "Ви впевнені, що бажаєте відкрити цей файл/теку на стільниці віддаленого пристрою?",
-      "xloc": [
-        "default.handlebars->47->1548"
-      ]
+      "uk": "Ви впевнені, що бажаєте відкрити цей файл/теку на стільниці віддаленого пристрою?"
     },
     {
       "bs": "Jeste li sigurni da želite deinstalirati odabranog agenta?",
