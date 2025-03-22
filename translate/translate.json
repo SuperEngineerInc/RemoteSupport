@@ -41224,10 +41224,13 @@
       "tr": "Intel AMT CIRA bağlandı",
       "uk": "Intel AMT CIRA підключено",
       "zh-chs": "英特尔 AMT CIRA 已连接",
-      "zh-cht": "英特爾 AMT CIRA 已連接",
+      "zh-cht": "英特爾 AMT CIRA 已連接"
+    },
+    {
+      "en": "Intel AMT CIRA detected",
       "xloc": [
-        "default.handlebars->47->274",
-        "default3.handlebars->35->271"
+        "default.handlebars->47->273",
+        "default3.handlebars->35->270"
       ]
     },
     {
@@ -41254,10 +41257,20 @@
       "tr": "Intel AMT CIRA'nın bağlantısı kesildi",
       "uk": "Intel AMT CIRA припинено",
       "zh-chs": "英特尔 AMT CIRA 断开连接",
-      "zh-cht": "英特爾 AMT CIRA 斷開連接",
+      "zh-cht": "英特爾 AMT CIRA 斷開連接"
+    },
+    {
+      "en": "Intel AMT CIRA not detected",
       "xloc": [
-        "default.handlebars->47->278",
-        "default3.handlebars->35->275"
+        "default.handlebars->47->277",
+        "default3.handlebars->35->274"
+      ]
+    },
+    {
+      "en": "Intel AMT connected",
+      "xloc": [
+        "default.handlebars->47->274",
+        "default3.handlebars->35->271"
       ]
     },
     {
@@ -41284,10 +41297,13 @@
       "tr": "Intel AMT algılandı",
       "uk": "Виявлено Intel AMT",
       "zh-chs": "检测到英特尔 AMT",
-      "zh-cht": "檢測到英特爾 AMT",
+      "zh-cht": "檢測到英特爾 AMT"
+    },
+    {
+      "en": "Intel AMT disconnected",
       "xloc": [
-        "default.handlebars->47->273",
-        "default3.handlebars->35->270"
+        "default.handlebars->47->278",
+        "default3.handlebars->35->275"
       ]
     },
     {
@@ -41344,11 +41360,7 @@
       "tr": "Intel AMT algılanmadı",
       "uk": "Intel AMT не виявлено",
       "zh-chs": "未检测到英特尔 AMT",
-      "zh-cht": "未檢測到英特爾 AMT",
-      "xloc": [
-        "default.handlebars->47->277",
-        "default3.handlebars->35->274"
-      ]
+      "zh-cht": "未檢測到英特爾 AMT"
     },
     {
       "bs": "Intel ASCII",
