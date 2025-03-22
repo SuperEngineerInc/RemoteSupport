@@ -41224,10 +41224,7 @@
       "tr": "Intel AMT CIRA bağlandı",
       "uk": "Intel AMT CIRA підключено",
       "zh-chs": "英特尔 AMT CIRA 已连接",
-      "zh-cht": "英特爾 AMT CIRA 已連接"
-    },
-    {
-      "en": "Intel AMT CIRA detected",
+      "zh-cht": "英特爾 AMT CIRA 已連接",
       "xloc": [
         "default.handlebars->47->273",
         "default3.handlebars->35->270"
@@ -41257,10 +41254,7 @@
       "tr": "Intel AMT CIRA'nın bağlantısı kesildi",
       "uk": "Intel AMT CIRA припинено",
       "zh-chs": "英特尔 AMT CIRA 断开连接",
-      "zh-cht": "英特爾 AMT CIRA 斷開連接"
-    },
-    {
-      "en": "Intel AMT CIRA not detected",
+      "zh-cht": "英特爾 AMT CIRA 斷開連接",
       "xloc": [
         "default.handlebars->47->277",
         "default3.handlebars->35->274"
