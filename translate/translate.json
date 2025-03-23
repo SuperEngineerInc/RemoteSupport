@@ -41226,8 +41226,8 @@
       "zh-chs": "英特尔 AMT CIRA 已连接",
       "zh-cht": "英特爾 AMT CIRA 已連接",
       "xloc": [
-        "default.handlebars->47->274",
-        "default3.handlebars->35->271"
+        "default.handlebars->47->273",
+        "default3.handlebars->35->270"
       ]
     },
     {
@@ -41256,8 +41256,38 @@
       "zh-chs": "英特尔 AMT CIRA 断开连接",
       "zh-cht": "英特爾 AMT CIRA 斷開連接",
       "xloc": [
-        "default.handlebars->47->278",
-        "default3.handlebars->35->275"
+        "default.handlebars->47->277",
+        "default3.handlebars->35->274"
+      ]
+    },
+    {
+      "bs": "Intel AMT povezan",
+      "ca": "Intel AMT connectat",
+      "cs": "Připojeno Intel AMT",
+      "da": "Intel AMT forbundet",
+      "de": "Intel AMT verbunden",
+      "en": "Intel AMT connected",
+      "es": "Intel AMT conectado",
+      "fi": "Intel AMT kytketty",
+      "fr": "Intel AMT connecté",
+      "hi": "Intel AMT कनेक्टेड",
+      "hu": "Intel AMT csatlakoztatva",
+      "it": "Intel AMT connesso",
+      "ja": "Intel AMT接続",
+      "ko": "Intel AMT 연결됨",
+      "nl": "Intel AMT verbonden",
+      "pl": "Intel AMT połączono",
+      "pt": "Intel AMT conectado",
+      "pt-br": "Intel AMT conectado",
+      "ru": "Intel AMT подключен",
+      "sv": "Intel AMT ansluten",
+      "tr": "Intel AMT bağlandı",
+      "uk": "Intel AMT підключено",
+      "zh-chs": "英特尔 AMT 已连接",
+      "zh-cht": "英特爾 AMT 已連接",
+      "xloc": [
+        "default.handlebars->47->274",
+        "default3.handlebars->35->271"
       ]
     },
     {
@@ -41284,10 +41314,36 @@
       "tr": "Intel AMT algılandı",
       "uk": "Виявлено Intel AMT",
       "zh-chs": "检测到英特尔 AMT",
-      "zh-cht": "檢測到英特爾 AMT",
+      "zh-cht": "檢測到英特爾 AMT"
+    },
+    {
+      "bs": "Intel AMT je prekinut",
+      "ca": "Intel AMT desconnectat",
+      "cs": "Intel AMT odpojen",
+      "da": "Intel AMT afbrudt",
+      "de": "Intel AMT getrennt",
+      "en": "Intel AMT disconnected",
+      "es": "Intel AMT desconectado",
+      "fi": "Intel AMT irrotettu",
+      "fr": "Intel AMT déconnecté",
+      "hi": "Intel AMT डिस्कनेक्ट हो गया",
+      "hu": "Intel AMT lecsatlakoztatva",
+      "it": "Intel AMT disconnesso",
+      "ja": "Intel AMTが切断されました",
+      "ko": "Intel AMT 연결 해제됨",
+      "nl": "Intel AMT verbroken",
+      "pl": "Intel AMT rozłączono",
+      "pt": "Intel AMT desconectado",
+      "pt-br": "Intel AMT desconectado",
+      "ru": "Intel AMT отключен",
+      "sv": "Intel AMT frånkopplad",
+      "tr": "Intel AMT 'nın bağlantısı kesildi",
+      "uk": "Intel AMT припинено",
+      "zh-chs": "英特尔 AMT 断开连接",
+      "zh-cht": "英特爾 AMT 斷開連接",
       "xloc": [
-        "default.handlebars->47->273",
-        "default3.handlebars->35->270"
+        "default.handlebars->47->278",
+        "default3.handlebars->35->275"
       ]
     },
     {
@@ -41344,11 +41400,7 @@
       "tr": "Intel AMT algılanmadı",
       "uk": "Intel AMT не виявлено",
       "zh-chs": "未检测到英特尔 AMT",
-      "zh-cht": "未檢測到英特爾 AMT",
-      "xloc": [
-        "default.handlebars->47->277",
-        "default3.handlebars->35->274"
-      ]
+      "zh-cht": "未檢測到英特爾 AMT"
     },
     {
       "bs": "Intel ASCII",
@@ -84608,7 +84660,26 @@
       ]
     },
     {
+      "bs": "Isprobajte novi meshcentralni ui",
+      "cs": "Vyzkoušejte nové uživatelské rozhraní MeshCentral",
+      "da": "Prøv den nye Meshcentral UI",
+      "de": "Probieren Sie die neue Meshcentral -Benutzeroberfläche",
       "en": "Try the new MeshCentral UI",
+      "es": "Prueba la nueva interfaz de usuario de Meshcentral",
+      "fi": "Kokeile uutta meshcentral -käyttöliittymää",
+      "fr": "Essayez la nouvelle interface utilisateur Meshcentral",
+      "hi": "नए मेशसेंट्रल यूआई का प्रयास करें",
+      "it": "Prova la nuova interfaccia utente MeshCentral",
+      "ja": "新しいMeshCentral UIをお試しください",
+      "ko": "새로운 meshcentral ui를 사용해보십시오",
+      "nl": "Probeer de nieuwe meshcentrale gebruikersinterface",
+      "pl": "Wypróbuj nowy interfejs Meshcentral",
+      "pt": "Experimente a nova interface do usuário do MeshCentral",
+      "pt-br": "Experimente a nova interface do usuário do MeshCentral",
+      "ro": "Încercați noua UI MeshCentral",
+      "ru": "Попробуйте новый сетчатый пользовательский интерфейс",
+      "sv": "Prova det nya MeshCentral UI",
+      "tr": "Yeni Meshcentral kullanıcı arayüzünü deneyin",
       "xloc": [
         "default.handlebars->container->masthead->textnewui->1",
         "default3.handlebars->container->masthead->textnewui->1"
