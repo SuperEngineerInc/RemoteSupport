@@ -10260,8 +10260,27 @@
       ]
     },
     {
+      "bs": "Sve teme",
+      "cs": "Všechna témata",
+      "da": "Alle temaer",
+      "de": "Alle Themen",
       "en": "All Themes",
+      "es": "Todos los temas",
+      "fi": "Kaikki teemat",
+      "fr": "Tous les thèmes",
+      "hi": "सभी थीम",
+      "it": "Tutti i temi",
+      "ja": "すべてのテーマ",
+      "ko": "모든 테마",
       "nl": "Alle thema's",
+      "pl": "Wszystkie tematy",
+      "pt": "Todos os temas",
+      "pt-br": "Todos os temas",
+      "ru": "Все темы",
+      "sv": "Alla teman",
+      "tr": "Tüm Temalar",
+      "zh-chs": "所有主题",
+      "zh-cht": "所有主題",
       "xloc": [
         "default3.handlebars->35->2105"
       ]
@@ -65288,7 +65307,27 @@
       ]
     },
     {
+      "bs": "Nedavne teme",
+      "cs": "Nedávná témata",
+      "da": "Seneste temaer",
+      "de": "Jüngste Themen",
       "en": "Recent Themes",
+      "es": "Temas recientes",
+      "fi": "Viimeaikaiset teemat",
+      "fr": "Thèmes récents",
+      "hi": "हाल के विषय",
+      "it": "Temi recenti",
+      "ja": "最近のテーマ",
+      "ko": "최근 테마",
+      "nl": "Recente thema's",
+      "pl": "Ostatnie tematy",
+      "pt": "Temas recentes",
+      "pt-br": "Temas recentes",
+      "ru": "Последние темы",
+      "sv": "Nya teman",
+      "tr": "Son temalar",
+      "zh-chs": "最近的主题",
+      "zh-cht": "最近的主題",
       "xloc": [
         "default3.handlebars->35->2104"
       ]
@@ -73030,7 +73069,27 @@
       ]
     },
     {
+      "bs": "Odaberite temu",
+      "cs": "Vyberte téma",
+      "da": "Vælg et tema",
+      "de": "Wählen Sie ein Thema",
       "en": "Select a theme",
+      "es": "Seleccione un tema",
+      "fi": "Valitse teema",
+      "fr": "Sélectionnez un thème",
+      "hi": "एक विषय का चयन करें",
+      "it": "Seleziona un tema",
+      "ja": "テーマを選択します",
+      "ko": "테마를 선택하십시오",
+      "nl": "Selecteer een thema",
+      "pl": "Wybierz motyw",
+      "pt": "Selecione um tema",
+      "pt-br": "Selecione um tema",
+      "ru": "Выберите тему",
+      "sv": "Välj ett tema",
+      "tr": "Bir Tema Seçin",
+      "zh-chs": "选择主题",
+      "zh-cht": "選擇主題",
       "xloc": [
         "default3.handlebars->35->2103"
       ]
@@ -80869,7 +80928,30 @@
       ]
     },
     {
+      "bs": "Promijeni temu",
+      "ca": "Canvia el tema",
+      "cs": "Přepnout téma",
+      "da": "Skift tema",
+      "de": "Theme ändern",
       "en": "Switch theme",
+      "es": "Cambiar tema",
+      "fi": "Vaihda teema",
+      "fr": "Changer le thème",
+      "hi": "थीम बदलें",
+      "hu": "Téma váltás",
+      "it": "Cambia tema",
+      "ja": "テーマを変更",
+      "ko": "테마 변경",
+      "nl": "Thema wijzigen",
+      "pl": "Zmień motyw",
+      "pt": "Mudar tema",
+      "pt-br": "Mudar tema",
+      "ru": "Сменить тему",
+      "sv": "Byt tema",
+      "tr": "Tema değiştir",
+      "uk": "Змінити тему",
+      "zh-chs": "切换主题",
+      "zh-cht": "切換主題",
       "xloc": [
         "default3.handlebars->35->2106",
         "default3.handlebars->container->column_l->p2->p2info->p2AccountActions->3->19"
