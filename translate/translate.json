@@ -5382,10 +5382,10 @@
       "xloc": [
         "default-mobile.handlebars->11->518",
         "default.handlebars->47->2249",
-        "default.handlebars->47->448",
+        "default.handlebars->47->447",
         "default.handlebars->47->931",
         "default3.handlebars->35->2245",
-        "default3.handlebars->35->445",
+        "default3.handlebars->35->444",
         "default3.handlebars->35->928"
       ]
     },
@@ -14779,9 +14779,9 @@
       "zh-cht": "CCM",
       "xloc": [
         "default-mobile.handlebars->11->517",
-        "default.handlebars->47->446",
+        "default.handlebars->47->445",
         "default.handlebars->47->929",
-        "default3.handlebars->35->443",
+        "default3.handlebars->35->442",
         "default3.handlebars->35->926"
       ]
     },
@@ -20002,9 +20002,9 @@
       "xloc": [
         "default-mobile.handlebars->11->4",
         "default.handlebars->47->11",
-        "default.handlebars->47->440",
+        "default.handlebars->47->448",
         "default3.handlebars->35->11",
-        "default3.handlebars->35->437",
+        "default3.handlebars->35->445",
         "sharing-mobile.handlebars->11->4",
         "sharing.handlebars->11->4",
         "ssh.handlebars->3->4",
@@ -40462,8 +40462,8 @@
       "pl": "W",
       "uk": "Вх",
       "xloc": [
-        "default.handlebars->47->444",
-        "default3.handlebars->35->441"
+        "default.handlebars->47->443",
+        "default3.handlebars->35->440"
       ]
     },
     {
@@ -42284,8 +42284,8 @@
       "pl": "Nazwa hosta Intel&reg; AMT",
       "uk": "Ім'я хоста Intel&reg; AMT",
       "xloc": [
-        "default.handlebars->47->365",
-        "default3.handlebars->35->362"
+        "default.handlebars->47->364",
+        "default3.handlebars->35->361"
       ]
     },
     {
@@ -42314,9 +42314,9 @@
       "zh-chs": "在Intel&reg; AMT尔AMT",
       "zh-cht": "在管理控制模式下啟動了Intel&reg; AMT",
       "xloc": [
-        "default.handlebars->47->447",
+        "default.handlebars->47->446",
         "default.handlebars->47->930",
-        "default3.handlebars->35->444",
+        "default3.handlebars->35->443",
         "default3.handlebars->35->927"
       ]
     },
@@ -42346,9 +42346,9 @@
       "zh-chs": "英特尔AMT在客户端控制模式下被激活",
       "zh-cht": "Intel&reg; AMT在客户端控制模式下被启动",
       "xloc": [
-        "default.handlebars->47->445",
+        "default.handlebars->47->444",
         "default.handlebars->47->928",
-        "default3.handlebars->35->442",
+        "default3.handlebars->35->441",
         "default3.handlebars->35->925"
       ]
     },
@@ -42359,8 +42359,8 @@
       "pl": "Intel&reg; AMT jest w trybie aktywacji",
       "uk": "Intel&reg; AMT знаходиться в режимі активації",
       "xloc": [
-        "default.handlebars->47->443",
-        "default3.handlebars->35->440"
+        "default.handlebars->47->442",
+        "default3.handlebars->35->439"
       ]
     },
     {
@@ -42370,8 +42370,8 @@
       "pl": "Intel&reg; AMT nie jest aktywowane",
       "uk": "Intel&reg; AMT не активовано",
       "xloc": [
-        "default.handlebars->47->441",
-        "default3.handlebars->35->438"
+        "default.handlebars->47->440",
+        "default3.handlebars->35->437"
       ]
     },
     {
@@ -42591,8 +42591,8 @@
       "nl": "Intel&reg; AMT status",
       "uk": "Стан Intel&reg; AMT",
       "xloc": [
-        "default.handlebars->47->366",
-        "default3.handlebars->35->363"
+        "default.handlebars->47->365",
+        "default3.handlebars->35->362"
       ]
     },
     {
@@ -46302,10 +46302,10 @@
       "zh-chs": "最后一次露面",
       "zh-cht": "最後一次露面",
       "xloc": [
-        "default.handlebars->47->364",
+        "default.handlebars->47->366",
         "default.handlebars->47->398",
         "default.handlebars->container->column_l->p1->devListToolbarSpan->1->0->9->devListToolbarSort->sortselect->11",
-        "default3.handlebars->35->361",
+        "default3.handlebars->35->363",
         "default3.handlebars->35->395",
         "default3.handlebars->container->column_l->p1->devListToolbarSpan->7->devListToolbarSort->sortselect->11"
       ]
@@ -63337,8 +63337,8 @@
       "nl": "Pre",
       "pl": "Przed",
       "xloc": [
-        "default.handlebars->47->442",
-        "default3.handlebars->35->439"
+        "default.handlebars->47->441",
+        "default3.handlebars->35->438"
       ]
     },
     {
