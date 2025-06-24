@@ -20376,6 +20376,12 @@
       ]
     },
     {
+      "en": "Connection Details...",
+      "xloc": [
+        "agent-translations.json"
+      ]
+    },
+    {
       "bs": "Greška veze",
       "ca": "Error de connexió",
       "cs": "Chyba připojení",
