@@ -9135,6 +9135,7 @@
     },
     {
       "ca": "Registres d'agents",
+      "de": "Agenten-Protokoll",
       "en": "Agent Logs",
       "nl": "Agent Logboeken",
       "uk": "Журнал Агента",
@@ -10259,7 +10260,7 @@
     },
     {
       "ca": "Tots els registres",
-      "de": "Alle Logs",
+      "de": "Alle Protokolle",
       "en": "All Logs",
       "nl": "Alle Logboeken",
       "uk": "Усі Журнали",
@@ -14013,6 +14014,7 @@
     },
     {
       "ca": "Registres de càrrega per lots",
+      "de": "Batch Upload Protokoll",
       "en": "Batch Upload Logs",
       "nl": "Batch Upload Logboeken",
       "uk": "Журнал Пакетного Вивантаження",
@@ -15846,6 +15848,7 @@
     },
     {
       "ca": "Canvia els registres de nodes",
+      "de": "Knotenänderungs-Protokoll",
       "en": "Change Node Logs",
       "nl": "Wijzig Node Logboeken",
       "uk": "Журнал Зміни Вузлів",
@@ -26202,7 +26205,7 @@
       "ca": "El dispositiu està en estat de repòs profund (S3)",
       "cs": "Zařízení je v hlubokém spánku (S3)",
       "da": "Enheden er i dyb dvale (S3)",
-      "de": "Gerät befindet sich im Tiefschlafzustand (S3)",
+      "de": "Gerät befindet sich im Tiefschlaf (S3)",
       "en": "Device is in deep sleep state (S3)",
       "es": "El dispositivo está en estado de reposo (S3)",
       "fi": "Laite on syvän unen tilassa (S3)",
@@ -26233,7 +26236,7 @@
       "ca": "El dispositiu està en estat de son profund (S3).",
       "cs": "Zařízení je v hlubokém spánku (S3).",
       "da": "Enheden er i dyb dvale (S3)",
-      "de": "Gerät befindet sich im Tiefschlafzustand (S3).",
+      "de": "Gerät befindet sich im Tiefschlaf (S3).",
       "en": "Device is in deep sleep state (S3).",
       "es": "El dispositivo está en estado de reposo (S3).",
       "fi": "Laite on syvän unen tilassa (S3).",
@@ -26323,7 +26326,7 @@
       "ca": "El dispositiu està en estat de repòs (S1)",
       "cs": "Zařízení je ve stavu spánku (S1)",
       "da": "Enheden er i slumre tilstand (S1)",
-      "de": "Gerät befindet sich im Schlafzustand (S1)",
+      "de": "Gerät befindet sich im Stand-By (S1)",
       "en": "Device is in sleep state (S1)",
       "es": "El dispositivo está en estado de suspensión (S1)",
       "fi": "Laite on lepotilassa (S1)",
@@ -26354,7 +26357,7 @@
       "ca": "El dispositiu està en estat de repòs (S1).",
       "cs": "Zařízení je ve stavu spánku (S1).",
       "da": "Enheden er i slumre tilstand (S1)",
-      "de": "Gerät befindet sich im Schlafzustand (S1).",
+      "de": "Gerät befindet sich im Stand-By (S1).",
       "en": "Device is in sleep state (S1).",
       "es": "El dispositivo está en estado de suspensión (S1).",
       "fi": "Laite on lepotilassa (S1).",
@@ -26384,7 +26387,7 @@
       "ca": "El dispositiu està en estat de repòs (S2)",
       "cs": "Zařízení je ve stavu spánku (S2)",
       "da": "Enheden er i slumre tilstand (S2)",
-      "de": "Gerät befindet sich im Schlafzustand (S2)",
+      "de": "Gerät befindet sich im Ruhezustand (S2)",
       "en": "Device is in sleep state (S2)",
       "es": "El dispositivo está en estado de suspensión (S2)",
       "fi": "Laite on lepotilassa (S2)",
@@ -26415,7 +26418,7 @@
       "ca": "El dispositiu està en estat de repòs (S2).",
       "cs": "Zařízení je ve stavu spánku (S2).",
       "da": "Enheden er i slumre tilstand (S2)",
-      "de": "Gerät befindet sich im Schlafzustand (S2).",
+      "de": "Gerät befindet sich im Ruhezustand (S2).",
       "en": "Device is in sleep state (S2).",
       "es": "El dispositivo está en estado de suspensión (S2).",
       "fi": "Laite on lepotilassa (S2).",
@@ -37042,6 +37045,7 @@
     },
     {
       "ca": "Anar a",
+      "de": "Gehe zu",
       "en": "GoTo",
       "nl": "GoTo",
       "pl": "IdźDo",
@@ -39215,6 +39219,7 @@
     },
     {
       "ca": "Llegible per a persones",
+      "de": "Dynamisch",
       "en": "Human Readable",
       "nl": "Human Readable",
       "pl": "Czytelnie dla człowieka",
@@ -44668,6 +44673,7 @@
     },
     {
       "ca": "Està Activat",
+      "de": "Ist aktiviert",
       "en": "IsActivated",
       "nl": "IsActivated",
       "pl": "Aktywny",
@@ -44680,6 +44686,7 @@
     },
     {
       "ca": "Està activat",
+      "de": "Ist eingeschaltet",
       "en": "IsEnabled",
       "nl": "IsEnabled",
       "pl": "Włączony",
@@ -44692,6 +44699,7 @@
     },
     {
       "ca": "És Propietat",
+      "de": "Ist verwaltet",
       "en": "IsOwned",
       "nl": "IsOwned",
       "pl": "Jest Własnością",
@@ -46201,7 +46209,7 @@
     },
     {
       "ca": "Última hora d'arrencada",
-      "de": "Letzte Boot Up Zeit",
+      "de": "Letzter Startvorgang",
       "en": "Last Boot Up Time",
       "nl": "Tijd van laatste opstart",
       "pl": "Czas Ostatniego Uruchomienia",
@@ -51234,6 +51242,7 @@
     },
     {
       "ca": "Registres manuals",
+      "de": "Manuelles Protokoll",
       "en": "Manual Logs",
       "nl": "Handmatige logboeken",
       "uk": "Журнал Власноручний",
@@ -51274,6 +51283,7 @@
     },
     {
       "ca": "ManufacturerId",
+      "de": "Hersteller-ID",
       "en": "ManufacturerId",
       "nl": "ManufacturerId",
       "pl": "ID Producenta",
@@ -51286,6 +51296,7 @@
     },
     {
       "ca": "Versió del fabricant",
+      "de": "Hersteller-Version",
       "en": "ManufacturerVersion",
       "nl": "ManufacturerVersion",
       "pl": "Wersja Wydania",
@@ -65983,6 +65994,7 @@
     },
     {
       "ca": "Registres de relleus",
+      "de": "Relay-Protokoll",
       "en": "Relay Logs",
       "nl": "Relay Logboeken",
       "uk": "Журнал Ретрансляцій",
@@ -67860,6 +67872,7 @@
     },
     {
       "ca": "Elimina els registres de nodes",
+      "de": "Knoten-Entfernungs-Protokoll",
       "en": "Remove Node Logs",
       "nl": "Verwijder node Logboeken",
       "uk": "Журнал Видалення Вузлів",
@@ -69800,6 +69813,7 @@
       ]
     },
     {
+      "de": "Agent/Dienst neustarten",
       "en": "Restart agent service",
       "xloc": [
         "default-mobile.handlebars->11->936",
@@ -70414,6 +70428,7 @@
     },
     {
       "ca": "Executeu registres d'ordres",
+      "de": "Befehls-Protokoll",
       "en": "Run Command Logs",
       "nl": "Voer opdracht logboeken uit",
       "uk": "Журнал Запуску Команд",
@@ -77732,7 +77747,7 @@
       "ca": "Dormir",
       "cs": "Spánek",
       "da": "Slumretilstand",
-      "de": "Schlafen",
+      "de": "Ruhezustand",
       "en": "Sleep",
       "es": "Suspender",
       "fi": "Nukkua",
@@ -77772,7 +77787,7 @@
       "ca": "Dispositius per dormir",
       "cs": "Uspat zařízení",
       "da": "Sæt enheder i slumretilstand",
-      "de": "Geräte schlafenlegen",
+      "de": "Geräte in Ruhezustand versetzen",
       "en": "Sleep devices",
       "es": "Suspender dispositivos",
       "fi": "Lepotilat",
@@ -77802,7 +77817,7 @@
       "ca": "Dorment",
       "cs": "Spí",
       "da": "I slumretilstand",
-      "de": "Schlafend",
+      "de": "Ruhezustand",
       "en": "Sleeping",
       "es": "Suspendiendo",
       "fi": "Nukkumassa",
@@ -79067,6 +79082,7 @@
     },
     {
       "ca": "SpecVersion",
+      "de": "TPM-Standard",
       "en": "SpecVersion",
       "nl": "SpecVersion",
       "pl": "Wersja",
@@ -80265,6 +80281,7 @@
     },
     {
       "ca": "Volums d'emmagatzematge",
+      "de": "Logische Laufwerke",
       "en": "Storage Volumes",
       "nl": "Opslagvolumes",
       "pl": "Woluminy Pamięci",
@@ -93572,6 +93589,7 @@
     },
     {
       "ca": "Sí",
+      "de": "Ja",
       "en": "Yes",
       "nl": "Ja",
       "xloc": [
