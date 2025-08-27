@@ -20602,8 +20602,8 @@
       "zh-cht": "控制台",
       "xloc": [
         "default-mobile.handlebars->11->579",
-        "default.handlebars->47->1140",
-        "default.handlebars->47->1165",
+        "default.handlebars->47->1148",
+        "default.handlebars->47->1173",
         "default.handlebars->container->topbar->1->1->MainSubMenuSpan->MainSubMenu->1->0->MainDevConsole",
         "default.handlebars->container->topbar->1->1->ServerSubMenuSpan->ServerSubMenu->1->0->ServerConsole",
         "default.handlebars->contextMenu->cxconsole",
@@ -20670,8 +20670,8 @@
       "zh-chs": "控制",
       "zh-cht": "控制",
       "xloc": [
-        "default.handlebars->47->1148",
-        "default.handlebars->47->1173",
+        "default.handlebars->47->1147",
+        "default.handlebars->47->1172",
         "default3.handlebars->35->1142",
         "default3.handlebars->35->1167",
         "messenger.handlebars->remoteImage->3->2"
@@ -37846,8 +37846,8 @@
       "zh-chs": "嘉宾分享",
       "zh-cht": "嘉賓分享",
       "xloc": [
-        "default.handlebars->47->1147",
-        "default.handlebars->47->1172",
+        "default.handlebars->47->1146",
+        "default.handlebars->47->1171",
         "default3.handlebars->35->1141",
         "default3.handlebars->35->1166"
       ]
@@ -47488,8 +47488,8 @@
       "zh-cht": "有限輸入",
       "xloc": [
         "default-mobile.handlebars->11->1012",
-        "default.handlebars->47->1145",
-        "default.handlebars->47->1170",
+        "default.handlebars->47->1144",
+        "default.handlebars->47->1169",
         "default.handlebars->47->2418",
         "default3.handlebars->35->1139",
         "default3.handlebars->35->1164",
@@ -55579,8 +55579,8 @@
       "zh-chs": "没有AMT",
       "zh-cht": "沒有AMT",
       "xloc": [
-        "default.handlebars->47->1144",
-        "default.handlebars->47->1169",
+        "default.handlebars->47->1143",
+        "default.handlebars->47->1168",
         "default3.handlebars->35->1138",
         "default3.handlebars->35->1163"
       ]
@@ -55772,8 +55772,8 @@
       "zh-chs": "没有桌面",
       "zh-cht": "沒有桌面",
       "xloc": [
-        "default.handlebars->47->1146",
-        "default.handlebars->47->1171",
+        "default.handlebars->47->1145",
+        "default.handlebars->47->1170",
         "default.handlebars->47->2414",
         "default.handlebars->47->2969",
         "default3.handlebars->35->1140",
@@ -55934,8 +55934,8 @@
       "zh-cht": "沒有檔案",
       "xloc": [
         "default-mobile.handlebars->11->1010",
-        "default.handlebars->47->1143",
-        "default.handlebars->47->1168",
+        "default.handlebars->47->1142",
+        "default.handlebars->47->1167",
         "default.handlebars->47->2416",
         "default.handlebars->47->2972",
         "default3.handlebars->35->1137",
@@ -55970,8 +55970,8 @@
       "zh-chs": "无输入",
       "zh-cht": "無輸入",
       "xloc": [
-        "default.handlebars->47->1141",
-        "default.handlebars->47->1166",
+        "default.handlebars->47->1140",
+        "default.handlebars->47->1165",
         "default3.handlebars->35->1135",
         "default3.handlebars->35->1160"
       ]
@@ -56493,8 +56493,8 @@
       "zh-cht": "沒有終端",
       "xloc": [
         "default-mobile.handlebars->11->1009",
-        "default.handlebars->47->1142",
-        "default.handlebars->47->1167",
+        "default.handlebars->47->1141",
+        "default.handlebars->47->1166",
         "default.handlebars->47->2415",
         "default.handlebars->47->2971",
         "default3.handlebars->35->1136",
