@@ -14805,7 +14805,7 @@
       "zh-cht": "大寫字母",
       "xloc": [
         "default.handlebars->container->column_l->p11->7->p11capslock",
-        "default3.handlebars->container->column_l->p11->7->p11capslock"
+        "default3.handlebars->container->column_l->p11->p11title->p11KeyboardLights->p11capslock"
       ]
     },
     {
@@ -35075,7 +35075,6 @@
       "hr": "Prva veza agenta",
       "it": "Prima connessione dell'agente",
       "ja": "最初のエージェント接続",
-      "ja-jp": "最初のエージェント接続",
       "ko": "첫 번째 에이전트 연결",
       "nl": "Eerste agentverbinding",
       "pl": "Pierwsze połączenie agenta",
@@ -35113,7 +35112,6 @@
       "hr": "Sučelje fiksne širine",
       "it": "Interfaccia a larghezza fissa",
       "ja": "固定幅インターフェイス",
-      "ja-jp": "固定幅インターフェイス",
       "ko": "고정 폭 인터페이스",
       "nl": "Interface met vaste breedte",
       "pl": "Interfejs o stałej szerokości",
@@ -35148,7 +35146,6 @@
       "hu": "Fix szélességű interfész",
       "it": "Interfaccia a larghezza fissa",
       "ja": "固定幅インターフェイス",
-      "ja-jp": "固定幅インターフェイス",
       "ko": "고정 폭 인터페이스",
       "nl": "Interface met vaste breedte",
       "pl": "Interfejs o stałej szerokości",
@@ -47459,7 +47456,6 @@
       "hr": "Sučelje lijeve trake",
       "it": "Interfaccia della barra sinistra",
       "ja": "左バーインターフェイス",
-      "ja-jp": "左側のバーインターフェイス",
       "ko": "왼쪽 바 인터페이스",
       "nl": "Linkerbalkinterface",
       "pl": "Interfejs z lewym pasem menu",
@@ -47692,7 +47688,6 @@
       "hu": "Bal oldali sáv",
       "it": "Interfaccia della barra sinistra",
       "ja": "左バーインターフェイス",
-      "ja-jp": "左側のバーインターフェイス",
       "ko": "왼쪽 바 인터페이스",
       "nl": "Linkerbalk interface",
       "pl": "Interfejs z lewym pasem menu",
@@ -50067,7 +50062,6 @@
       "hr": "Stvoren token za prijavu",
       "it": "Token di accesso creato",
       "ja": "ログイントークンが作成されました",
-      "ja-jp": "ログイントークンが作成されました",
       "ko": "로그인 토큰이 생성되었습니다.",
       "nl": "Inlogtoken aangemaakt",
       "pl": "Utworzono token logowania",
@@ -55275,7 +55269,7 @@
       "zh-cht": "NUM",
       "xloc": [
         "default.handlebars->container->column_l->p11->7->p11numlock",
-        "default3.handlebars->container->column_l->p11->7->p11numlock"
+        "default3.handlebars->container->column_l->p11->p11title->p11KeyboardLights->p11numlock"
       ]
     },
     {
@@ -71649,7 +71643,7 @@
       "zh-cht": "滾動",
       "xloc": [
         "default.handlebars->container->column_l->p11->7->p11scrolllock",
-        "default3.handlebars->container->column_l->p11->7->p11scrolllock"
+        "default3.handlebars->container->column_l->p11->p11title->p11KeyboardLights->p11scrolllock"
       ]
     },
     {
@@ -84769,7 +84763,6 @@
       "hr": "Uključi tamni način rada",
       "it": "Attiva la modalità oscura",
       "ja": "ダークモードの切り替え",
-      "ja-jp": "ダークモードの切り替え",
       "ko": "다크 모드 전환",
       "nl": "Schakel de donkere modus in",
       "pl": "Przełącz tryb ciemny",
@@ -84845,7 +84838,6 @@
       "hr": "Uključi/isključi traku podnožja",
       "it": "Attiva/disattiva la barra del piè di pagina",
       "ja": "フッターバーの切り替え",
-      "ja-jp": "フッターバーの切り替え",
       "ko": "바닥 글 바 전환",
       "nl": "Schakel de voettekstbalk in",
       "pl": "Przełącznik stopki",
@@ -84878,7 +84870,6 @@
       "hr": "Uključi/isključi svjetlosni način",
       "it": "Attiva la modalità luce",
       "ja": "ライトモードの切り替え",
-      "ja-jp": "ライトモードの切り替え",
       "ko": "조명 모드 전환",
       "nl": "Schakel de lichtmodus in",
       "pl": "Przełącz tryb światła",
@@ -84911,7 +84902,6 @@
       "hr": "Uključi/isključi moderno korisničko sučelje",
       "it": "Attiva/disattiva l'interfaccia utente moderna",
       "ja": "モダンな UI を切り替え",
-      "ja-jp": "モダンな UI を切り替え",
       "ko": "최신 UI 전환",
       "nl": "Schakel moderne gebruikersinterface in",
       "pl": "Przełącz nowoczesny interfejs użytkownika",
@@ -85069,7 +85059,6 @@
       "hu": "Lábléc váltása",
       "it": "Attiva/disattiva la barra del piè di pagina",
       "ja": "フッターバーの切り替え",
-      "ja-jp": "フッターバーの切り替え",
       "ko": "바닥 글 바 전환",
       "nl": "Schakel de voettekstbalk in",
       "pl": "Przełącznik stopki",
@@ -85466,7 +85455,6 @@
       "hr": "Sučelje gornje trake",
       "it": "Interfaccia della barra superiore",
       "ja": "トップバーインターフェイス",
-      "ja-jp": "トップバーインターフェイス",
       "ko": "상단 바 인터페이스",
       "nl": "Boven werkbalk interface",
       "pl": "Interfejs z górnym paskiem menu",
@@ -85501,7 +85489,6 @@
       "hu": "Felső sáv",
       "it": "Interfaccia della barra superiore",
       "ja": "トップバーインターフェース",
-      "ja-jp": "トップバーインターフェイス",
       "ko": "상단 바 인터페이스",
       "nl": "Boven werkbalk interface",
       "pl": "Interfejs z górnym paskiem menu",
@@ -86390,7 +86377,6 @@
       "hr": "Postavke korisničkog sučelja",
       "it": "Impostazioni dell'interfaccia utente",
       "ja": "UI設定",
-      "ja-jp": "UI設定",
       "ko": "UI 설정",
       "nl": "UI-instellingen",
       "pl": "Ustawienia interfejsu użytkownika",
@@ -91793,7 +91779,6 @@
       "hr": "Napon",
       "it": "Voltaggio",
       "ja": "電圧",
-      "ja-jp": "電圧",
       "ko": "전압",
       "nl": "Spanning",
       "pl": "Woltaż",
