@@ -66431,6 +66431,36 @@
       ]
     },
     {
+      "bs": "Osvježite detaljne informacije.",
+      "ca": "Actualitzeu la informació detallada.",
+      "cs": "Obnovte podrobné informace.",
+      "da": "Opdater detaljerede oplysninger.",
+      "de": "Aktualisieren Sie detaillierte Informationen.",
+      "en": "Refresh details information.",
+      "es": "Actualice la información detallada.",
+      "fi": "Päivitä yksityiskohtaiset tiedot.",
+      "fr": "Actualisez les informations détaillées.",
+      "hi": "विवरण जानकारी ताज़ा करें।",
+      "hu": "Részletes információk frissítése.",
+      "it": "Aggiorna le informazioni dettagliate.",
+      "ja": "詳細情報を更新します。",
+      "ko": "세부 정보 새로 고침.",
+      "nl": "Vernieuw gedetailleerde informatie.",
+      "pl": "Odśwież szczegółowe informacje.",
+      "pt": "Atualize as informações detalhadas.",
+      "pt-br": "Atualize as informações detalhadas.",
+      "ru": "Обновите подробную информацию.",
+      "sv": "Uppdatera detaljerad information.",
+      "tr": "Ayrıntılı bilgileri yenileyin.",
+      "uk": "Оновіть детальну інформацію.",
+      "zh-chs": "刷新详细信息。",
+      "zh-cht": "刷新詳細信息。",
+      "xloc": [
+        "default.handlebars->container->column_l->p17->p17title->devListToolbarViewIcons3",
+        "default3.handlebars->container->column_l->p17->p17title->devListToolbarViewIcons3"
+      ]
+    },
+    {
       "bs": "Osvježite radnu površinu",
       "ca": "Actualitzeu l'escriptori",
       "cs": "Obnovte plochu",
